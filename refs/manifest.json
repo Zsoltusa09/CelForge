@@ -1,0 +1,714 @@
+[
+  {
+    "id": "study-01",
+    "title": "Braced post",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/1-bit-platformer-pack",
+    "members": [
+      "Tiles/Transparent/tile_0201.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/1-bit-platformer-pack",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "5760a322b1081bb7f36d311ce05da2d4c2d5612738d5ab71dcf0b6cc88060963"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "icon",
+    "action": "still",
+    "view": "side",
+    "scale": 16,
+    "palette": "one-bit",
+    "path": "study-01.png",
+    "note": "Two triangular holes beneath the top beam separate both braces from the narrow central post."
+  },
+  {
+    "id": "study-02",
+    "title": "Twin spikes",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/1-bit-platformer-pack",
+    "members": [
+      "Tiles/Transparent/tile_0203.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/1-bit-platformer-pack",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "8571f95136833c18043f7baefb0d745dfeac76f5ef28fac46532da29f23cdf74"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "icon",
+    "action": "still",
+    "view": "side",
+    "scale": 16,
+    "palette": "one-bit",
+    "path": "study-02.png",
+    "note": "Two bright tips rise above a shared horizontal base with a dark notch between them."
+  },
+  {
+    "id": "study-03",
+    "title": "Sun disk",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/1-bit-platformer-pack",
+    "members": [
+      "Tiles/Transparent/tile_0216.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/1-bit-platformer-pack",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "9f80c829ede46eed971be20bc15a84c9319c55dede90718915722b940dbb6465"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "icon",
+    "action": "still",
+    "view": "side",
+    "scale": 16,
+    "palette": "one-bit",
+    "path": "study-03.png",
+    "note": "The brightest central block is larger than each of the surrounding detached flecks."
+  },
+  {
+    "id": "study-04",
+    "title": "Two adjacent creature poses",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/1-bit-platformer-pack",
+    "members": [
+      "Tiles/Transparent/tile_0240.png",
+      "Tiles/Transparent/tile_0241.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/1-bit-platformer-pack",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "77be7d274dd2288012f6a5bfe5d9707e083c27d802f356054d506771cfd9c7d6",
+      "90aea95d36cd542131107152399b70f252a7598361129445eefc3894c30ca1ae"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ],
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0,
+      1
+    ],
+    "durations_ms": [
+      140,
+      140
+    ],
+    "duration_source": "Study inference from neighboring tiles. Publisher supplies neither an ordered clip nor exposures.",
+    "subject": "creature",
+    "action": "idle",
+    "view": "side",
+    "scale": 16,
+    "palette": "one-bit",
+    "path": "study-04.png",
+    "note": "The left lobe retains its dark hole. The right edge changes while the broad central mass stays aligned."
+  },
+  {
+    "id": "study-05",
+    "title": "Flower patch",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "members": [
+      "Tiles/tile_0002.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "ea524c6974ad6203f46a3e68a360883d0d53dbbdaa237f6cd81ac6fd5be6ea7c"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "tile",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-05.png",
+    "note": "Two pale flower centers sit on a diagonal across the green field, with dark leaves on the opposite diagonal."
+  },
+  {
+    "id": "study-06",
+    "title": "Autumn tree",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "members": [
+      "Tiles/tile_0015.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e1d230db0d9b559d564a5062ea574e8233d5b0c4cd143377756a38cf11f7027c"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "tile",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-06.png",
+    "note": "The crown narrows to a single trunk below the darkest band. Its brightest cluster sits inside the upper crown."
+  },
+  {
+    "id": "study-07",
+    "title": "Mushroom pair",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "members": [
+      "Tiles/tile_0029.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "0d55333ffe4c1d3be705978bdf1c176a871c25a6bde232dfba5c359b1a433294"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "tile",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-07.png",
+    "note": "The large cap has a broad pale patch above a short stem. A smaller mushroom repeats the profile lower right."
+  },
+  {
+    "id": "study-08",
+    "title": "Fence junction",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "members": [
+      "Tiles/tile_0045.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "4e64ae7ed028b443d8823ccbbb18b1b90b568b8ce34fb24b24bf07e8582853b5"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "tile",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-08.png",
+    "note": "The horizontal rail runs behind a brighter upright. Dark pixels under the rail keep both shapes legible."
+  },
+  {
+    "id": "study-09",
+    "title": "Ninja Frog Run",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "members": [
+      "Free/Main Characters/Ninja Frog/Run (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "4fca7321ae84f234e232ff0da132e028f69363cdee55999961525561bbf57a7c"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ],
+      [
+        224,
+        0,
+        32,
+        32
+      ],
+      [
+        256,
+        0,
+        32,
+        32
+      ],
+      [
+        288,
+        0,
+        32,
+        32
+      ],
+      [
+        320,
+        0,
+        32,
+        32
+      ],
+      [
+        352,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher pack page specifies 50 ms per frame.",
+    "subject": "character",
+    "action": "run",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-09.png",
+    "note": "The red headband tail extends to the left on the compressed poses. The feet alternately separate and draw beneath the head."
+  },
+  {
+    "id": "study-10",
+    "title": "Mask Dude Idle",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "members": [
+      "Free/Main Characters/Mask Dude/Idle (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "ded44a6ee1985f19201f87e11b373ac23db0541f27d7dfe8a2014848cb6ae66a"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ],
+      [
+        224,
+        0,
+        32,
+        32
+      ],
+      [
+        256,
+        0,
+        32,
+        32
+      ],
+      [
+        288,
+        0,
+        32,
+        32
+      ],
+      [
+        320,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher pack page specifies 50 ms per frame.",
+    "subject": "character",
+    "action": "idle",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-10.png",
+    "note": "The mask keeps its paired dark vertical bars as the body rises. The feet occupy a narrow band while the upper edge shifts."
+  },
+  {
+    "id": "study-11",
+    "title": "hit_spark",
+    "author": "ScrappyStudio",
+    "source_page": "https://scrappystudio.itch.io/pixel-burst-fx-lite",
+    "members": [
+      "PixelBurstFX_Lite/sheets/fire/hit_spark_fire.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://scrappystudio.itch.io/pixel-burst-fx-lite",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "4d74b278d1d3d8ad72b2b06f9906e69c90cc25936fc9049ca37fe08b2d58e2e2"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        64,
+        0,
+        64,
+        64
+      ],
+      [
+        128,
+        0,
+        64,
+        64
+      ],
+      [
+        192,
+        0,
+        64,
+        64
+      ],
+      [
+        256,
+        0,
+        64,
+        64
+      ],
+      [
+        320,
+        0,
+        64,
+        64
+      ],
+      [
+        384,
+        0,
+        64,
+        64
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "durations_ms": [
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56
+    ],
+    "duration_source": "PixelBurstFX_Lite/sheets/fire/hit_spark_fire.json",
+    "subject": "effect",
+    "action": "burst",
+    "view": "side",
+    "scale": 64,
+    "palette": "fire",
+    "path": "study-11.png",
+    "note": "A compact hot center gives way to separated radial spokes, then isolated warm flecks on the same rays."
+  },
+  {
+    "id": "study-12",
+    "title": "slash",
+    "author": "ScrappyStudio",
+    "source_page": "https://scrappystudio.itch.io/pixel-burst-fx-lite",
+    "members": [
+      "PixelBurstFX_Lite/sheets/fire/slash_fire.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://scrappystudio.itch.io/pixel-burst-fx-lite",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "543a19cc3f072aa9bc519d1c729a0570cc34aa9e63d1e95a3d373ec43722eb4b"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        64,
+        64
+      ],
+      [
+        64,
+        0,
+        64,
+        64
+      ],
+      [
+        128,
+        0,
+        64,
+        64
+      ],
+      [
+        192,
+        0,
+        64,
+        64
+      ],
+      [
+        256,
+        0,
+        64,
+        64
+      ],
+      [
+        320,
+        0,
+        64,
+        64
+      ],
+      [
+        384,
+        0,
+        64,
+        64
+      ],
+      [
+        448,
+        0,
+        64,
+        64
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "durations_ms": [
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56,
+      56
+    ],
+    "duration_source": "PixelBurstFX_Lite/sheets/fire/slash_fire.json",
+    "subject": "effect",
+    "action": "burst",
+    "view": "side",
+    "scale": 64,
+    "palette": "fire",
+    "path": "study-12.png",
+    "note": "The bright inner edge traces an arc before the left end recedes. A small isolated ember follows the broad right-hand sweep."
+  }
+]

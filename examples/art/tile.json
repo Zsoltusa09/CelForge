@@ -1,0 +1,28 @@
+{
+  "direction": "loop",
+  "frames": [
+    {
+      "duration": 100,
+      "id": "f1",
+      "offset": [
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "rect": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "source": [
+        16,
+        16
+      ]
+    }
+  ],
+  "tags": {}
+}

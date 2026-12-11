@@ -1,0 +1,4 @@
+{"open":"examples/art/courier-before.cel"}
+{"tool":"view","mode":"crop","frame":"f3","rect":[8,17,9,8],"path":"before.png","scale":6}
+{"doc":"courier","base":19,"key":"repair-example","target":{"layer":"satchel","frame":"f3"},"script":"pixel 13 21 10\npixel 12 21 brass","observe":{"mode":"crop","rect":[8,17,9,8],"scale":6,"path":"after.png"}}
+{"tool":"inspect","since":19}
