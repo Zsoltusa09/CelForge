@@ -8,9 +8,9 @@ Draw a sprite, animate it, and fix a single frame with an AI agent or a native e
 
 | Choose your setup | Download |
 | --- | --- |
-| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/Cel.Forge-Studio-linux-x86_64.tar.gz) |
-| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/Cel.Forge-Headless-linux-x86_64.tar.gz) |
-| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/draw-pixel-art.zip) |
+| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.0/downloads/Cel.Forge-Studio-linux-x86_64.tar.gz) |
+| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.0/downloads/Cel.Forge-Headless-linux-x86_64.tar.gz) |
+| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.0/downloads/draw-pixel-art.zip) |
 | Build or modify the program | [Source ZIP](https://github.com/Zsoltusa09/CelForge/archive/refs/tags/v0.1.0.zip) |
 
 [Release notes and SHA-256 checksums](https://github.com/Zsoltusa09/CelForge/releases/tag/v0.1.0)
