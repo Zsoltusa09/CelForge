@@ -4,16 +4,29 @@ Draw a sprite, animate it, and fix a single frame with an AI agent or a native e
 
 ![Six courier poses with a yellow satchel, a repeating tile and smoke animation](examples/art/overview.png)
 
-## Download v0.1.0
+## How the AI draws
+
+The [skill](.agents/skills/draw-pixel-art/SKILL.md) directs the agent to draw and animate with Cel.Forge and rules out ImageGen. This is an instruction for agents, not a technical restriction on other programs. For a large scene the agent plans every asset and movement, then checks each drawing, its motion and the final composite.
+
+- [Style guide](.agents/skills/draw-pixel-art/references/styles.md) covers tiny sprites through detailed realism, with illustrated reading for anatomy and lighting.
+- [Motion workshop](.agents/skills/draw-pixel-art/references/motion.md) includes jump timing, foot planting, prop transfers, acting, effects and camera moves.
+- [Browse 27 offline studies](refs/README.md) or inspect the two sheets below.
+
+![Scenes, lighting and inventory studies](refs/styles.png)
+![Tiles, silhouettes and animation poses](refs/contact.png)
+
+## Download v0.1.1
+
+This update changes the skill and reference library. The Rust executables are unchanged from v0.1.0.
 
 | Choose your setup | Download |
 | --- | --- |
-| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.0/downloads/Cel.Forge-Studio-linux-x86_64.tar.gz) |
-| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.0/downloads/Cel.Forge-Headless-linux-x86_64.tar.gz) |
-| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.0/downloads/draw-pixel-art.zip) |
-| Build or modify the program | [Source ZIP](https://github.com/Zsoltusa09/CelForge/archive/refs/tags/v0.1.0.zip) |
+| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.1/downloads/Cel.Forge-Studio-linux-x86_64.tar.gz) |
+| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.1/downloads/Cel.Forge-Headless-linux-x86_64.tar.gz) |
+| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.1/downloads/draw-pixel-art.zip) |
+| Build or modify the program | [Source ZIP](https://github.com/Zsoltusa09/CelForge/archive/refs/tags/v0.1.1.zip) |
 
-[Release notes and SHA-256 checksums](https://github.com/Zsoltusa09/CelForge/releases/tag/v0.1.0)
+[Release notes and SHA-256 checksums](https://github.com/Zsoltusa09/CelForge/releases/tag/v0.1.1)
 
 Cel.Forge runs locally without an API key. Your AI client handles model access and any provider charges. The skill teaches an agent how to plan poses, review motion and repair artwork. Install Studio or Headless for the drawing tools.
 
@@ -49,7 +62,7 @@ codex mcp add celforge -- "$PWD/bin/celforge" mcp
 codex mcp list
 ```
 
-Start a new Codex session in this folder. The [drawing skill](.agents/skills/draw-pixel-art/SKILL.md) is in `.agents/skills/draw-pixel-art/`. To use the skill in another project, extract the skill ZIP into that project's `.agents/skills/` directory. For reference lookups from another directory, set the server environment variable `CELFORGE_REFS` to the absolute path of Studio's `refs` folder.
+Start a new Codex session in this folder. The [drawing skill](.agents/skills/draw-pixel-art/SKILL.md) is in `.agents/skills/draw-pixel-art/`. To use the skill in another project, extract the skill ZIP into that project's `.agents/skills/` directory. For reference lookups from another directory, set the server environment variable `CELFORGE_REFS` to the absolute path of the `refs` folder in either Linux package or the extracted skill ZIP's `draw-pixel-art/references/refs` folder.
 
 For other MCP clients, choose **stdio**, set the command to the absolute path to `bin/celforge`, and pass `mcp` as its sole argument. Run the server with access to a dedicated art directory. It can read and write files accessible to its process.
 
@@ -99,6 +112,6 @@ python3 -m venv .venv
 
 ## License and contributions
 
-The code, drawing skill and original example artwork are available under the [MIT license](LICENSE). The twelve reference studies are CC0 assets by Kenney, Pixel Frog and ScrappyStudio. See the [contact sheet](refs/contact.png) and publisher notices under `refs/`. Dependency licenses accompany the Linux downloads.
+The code, drawing skill and original example artwork are available under the [MIT license](LICENSE). The 27 reference studies use CC0 assets by Kenney, Pixel Frog, ScrappyStudio, Luis Zuno (ansimuz) and Jetrel. See the [contact sheet](refs/contact.png) and publisher notices under `refs/`. Dependency licenses accompany the Linux downloads.
 
 [Report a bug or suggest a feature](https://github.com/Zsoltusa09/CelForge/issues). Include your OS, version and a minimal example with private paths and credentials removed.

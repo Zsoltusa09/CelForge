@@ -5,6 +5,27 @@ description: Create, animate, review, or repair game-ready pixel art with Cel.Fo
 
 # Draw and animate pixel art
 
+## Use Cel.Forge for every drawn frame
+
+Draw, animate, repair, render and export the pixel art with **Cel.Forge** through its CLI, MCP tools or editor. Do **not** invoke ImageGen, another generative image or video model, or a separate rasterizer for artwork. Never downsample a generated picture or trace one into a cel. Scripts may plan coordinates, emit Cel.Forge commands, verify exports or mux audio and video from finished frames. Keep the editable project and reproducible commands. Say which tools actually did each job.
+
+Check for the four MCP tools or a working `celforge` binary (also try `bin/celforge` or `target/release/celforge`). If missing, use the repository build instructions. If still blocked, explain the missing dependency and provide a plan or command script. Never silently switch renderers or claim an unrendered result.
+
+## Plan before the first mark
+
+1. Write a short plan even for a single prop. For a scene, keep a working checklist alongside the project. Break the brief into shots and beats. List **every** asset, including distant structures, tiny props, ground transitions, cast shadows, reflections, particles, lettering and each animated part. Note dependencies and what must remain unchanged.
+2. Budget time for a drawing pass, a motion pass where applicable and a review **for each item**. Reserve time for integration, repairs and export checks. A large scene needs more passes. Never use its size to justify unfinished small parts, generic filler, a static substitute for motion or a rushed last shot. Work in saved batches and resume the checklist if interrupted. Identify remaining work honestly.
+3. Choose a [style and study](references/styles.md). For animation read the [motion guide](references/motion.md). Set the shared camera, grid, horizon, ground contacts, light, palette and timeline. Block the whole composition and key poses in Cel.Forge to test scale and staging before polishing.
+4. Work asset by asset. For each, finish the silhouette, internal planes, material cues, edges and smallest identifying detail. Review an actual crop and the native-size composite. Then finish every action, transition and secondary movement. Review a pose strip and playback. Mark the item checked only after it works in context. Quiet distant shapes deserve just as much design care as the hero.
+5. Revisit the whole frame after each group. Check contacts and occlusion, consistent pixel scale, visual hierarchy, accidental tangencies and the path of the viewer's eye. Look at the corners and the last frames too. Fix problems locally, then repeat the affected checks.
+
+Example working rows (replace with the actual inventory)
+
+| Asset / layer | Beat and anchor | Finish test | Still | Motion | Composite |
+|---|---|---|---|---|---|
+| Flower | offer → exchange, stem at grip | petals separate from cheek, fingers cover stem | pending | pending | pending |
+| Grass at feet | stance → landing, floor y=72 | clumps overlap soles, shadow stays on floor | pending | pending | pending |
+
 ## Establish the art direction
 
 Read the brief and inspect one neighboring asset if the project has an established style. Record native dimensions, camera angle, palette roles, direction of light, pivot, background, and intended playback size in one short line. For an unspecified game icon, start at 16×16 or 24×24. For a character with expressive limbs, try 32×32. Adjust to the project's scale. Identify the one feature the player must recognize at a glance.

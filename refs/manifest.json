@@ -32,7 +32,8 @@
     "scale": 16,
     "palette": "one-bit",
     "path": "study-01.png",
-    "note": "Two triangular holes beneath the top beam separate both braces from the narrow central post."
+    "note": "Two triangular holes beneath the top beam separate both braces from the narrow central post.",
+    "style": "one-bit"
   },
   {
     "id": "study-02",
@@ -67,7 +68,8 @@
     "scale": 16,
     "palette": "one-bit",
     "path": "study-02.png",
-    "note": "Two bright tips rise above a shared horizontal base with a dark notch between them."
+    "note": "Two bright tips rise above a shared horizontal base with a dark notch between them.",
+    "style": "one-bit"
   },
   {
     "id": "study-03",
@@ -102,7 +104,8 @@
     "scale": 16,
     "palette": "one-bit",
     "path": "study-03.png",
-    "note": "The brightest central block is larger than each of the surrounding detached flecks."
+    "note": "The brightest central block is larger than each of the surrounding detached flecks.",
+    "style": "one-bit"
   },
   {
     "id": "study-04",
@@ -149,7 +152,8 @@
     "scale": 16,
     "palette": "one-bit",
     "path": "study-04.png",
-    "note": "The left lobe retains its dark hole. The right edge changes while the broad central mass stays aligned."
+    "note": "The left lobe retains its dark hole. The right edge changes while the broad central mass stays aligned.",
+    "style": "one-bit"
   },
   {
     "id": "study-05",
@@ -184,7 +188,8 @@
     "scale": 16,
     "palette": "limited",
     "path": "study-05.png",
-    "note": "Two pale flower centers sit on a diagonal across the green field, with dark leaves on the opposite diagonal."
+    "note": "Two pale flower centers sit on a diagonal across the green field, with dark leaves on the opposite diagonal.",
+    "style": "tile"
   },
   {
     "id": "study-06",
@@ -219,7 +224,8 @@
     "scale": 16,
     "palette": "limited",
     "path": "study-06.png",
-    "note": "The crown narrows to a single trunk below the darkest band. Its brightest cluster sits inside the upper crown."
+    "note": "The crown narrows to a single trunk below the darkest band. Its brightest cluster sits inside the upper crown.",
+    "style": "tile"
   },
   {
     "id": "study-07",
@@ -254,7 +260,8 @@
     "scale": 16,
     "palette": "limited",
     "path": "study-07.png",
-    "note": "The large cap has a broad pale patch above a short stem. A smaller mushroom repeats the profile lower right."
+    "note": "The large cap has a broad pale patch above a short stem. A smaller mushroom repeats the profile lower right.",
+    "style": "tile"
   },
   {
     "id": "study-08",
@@ -289,7 +296,8 @@
     "scale": 16,
     "palette": "limited",
     "path": "study-08.png",
-    "note": "The horizontal rail runs behind a brighter upright. Dark pixels under the rail keep both shapes legible."
+    "note": "The horizontal rail runs behind a brighter upright. Dark pixels under the rail keep both shapes legible.",
+    "style": "tile"
   },
   {
     "id": "study-09",
@@ -414,7 +422,8 @@
     "scale": 32,
     "palette": "limited",
     "path": "study-09.png",
-    "note": "The red headband tail extends to the left on the compressed poses. The feet alternately separate and draw beneath the head."
+    "note": "The red headband tail extends to the left on the compressed poses. The feet alternately separate and draw beneath the head.",
+    "style": "chibi"
   },
   {
     "id": "study-10",
@@ -531,7 +540,8 @@
     "scale": 32,
     "palette": "limited",
     "path": "study-10.png",
-    "note": "The mask keeps its paired dark vertical bars as the body rises. The feet occupy a narrow band while the upper edge shifts."
+    "note": "The mask keeps its paired dark vertical bars as the body rises. The feet occupy a narrow band while the upper edge shifts.",
+    "style": "chibi"
   },
   {
     "id": "study-11",
@@ -616,7 +626,8 @@
     "scale": 64,
     "palette": "fire",
     "path": "study-11.png",
-    "note": "A compact hot center gives way to separated radial spokes, then isolated warm flecks on the same rays."
+    "note": "A compact hot center gives way to separated radial spokes, then isolated warm flecks on the same rays.",
+    "style": "vfx"
   },
   {
     "id": "study-12",
@@ -709,6 +720,576 @@
     "scale": 64,
     "palette": "fire",
     "path": "study-12.png",
-    "note": "The bright inner edge traces an arc before the left end recedes. A small isolated ember follows the broad right-hand sweep."
+    "note": "The bright inner edge traces an arc before the left end recedes. A small isolated ember follows the broad right-hand sweep.",
+    "style": "vfx"
+  },
+  {
+    "id": "study-13",
+    "title": "Moated fort",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/bit-pack",
+    "archive": "bit-pack.zip",
+    "members": [
+      "Sample_fantasy.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/bit-pack",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "974528ba1ff2b939f94943f1e06fbce5d3d0aeb39ffac944264c85344f41ac70"
+    ],
+    "rects": [
+      [
+        90,
+        0,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-13.png",
+    "style": "limited",
+    "note": "The unbroken blue moat encloses a dense wall pattern. Red roof tiles point to the single entrance."
+  },
+  {
+    "id": "study-14",
+    "title": "Tavern",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/bit-pack",
+    "archive": "bit-pack.zip",
+    "members": [
+      "Sample_interior.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/bit-pack",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e057e68d2c411b89fcb36287e0c9a0cd4843869b0ab79a1c2dcbe2f62aa073ee"
+    ],
+    "rects": [
+      [
+        290,
+        62,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-14.png",
+    "style": "interior",
+    "note": "Three identical stool tops establish scale. A gap between them and the pale walls keeps the floor open."
+  },
+  {
+    "id": "study-15",
+    "title": "Staggered ledges",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/bit-pack",
+    "archive": "bit-pack.zip",
+    "members": [
+      "Sample_platformer.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/bit-pack",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "671ab1ddf98f783f8dc3252ff3ebf6a82d21c288608d69dcb11828832b636128"
+    ],
+    "rects": [
+      [
+        320,
+        105,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "side",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-15.png",
+    "style": "minimal",
+    "note": "The two bright figures contrast with dark empty air. Only the upper rim of each ledge stays continuous."
+  },
+  {
+    "id": "study-16",
+    "title": "Brick road",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/bit-pack",
+    "archive": "bit-pack.zip",
+    "members": [
+      "Sample_urban.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/bit-pack",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "bd6aa308061a4ca304399796aaea2022d12a60418984884d56a4121cac6cba4c"
+    ],
+    "rects": [
+      [
+        404,
+        0,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-16.png",
+    "style": "night",
+    "note": "Brickwork changes direction at the junction. The warm figure reads against a much darker version of the same hue."
+  },
+  {
+    "id": "study-17",
+    "title": "Farm loft",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/isometric-miniature-farm",
+    "archive": "isometric-miniature-farm.zip",
+    "members": [
+      "Sample.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/isometric-miniature-farm",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "429a4b996837af7ab6a88467443b349660ffd9aa23a3c775481cc30b7267eba5"
+    ],
+    "rects": [
+      [
+        478,
+        70,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "isometric",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-17.png",
+    "style": "isometric",
+    "note": "Parallel grain follows each beam separately. Pale post collars punctuate the diagonal deck edge."
+  },
+  {
+    "id": "study-18",
+    "title": "Crypt",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/micro-roguelike",
+    "archive": "micro-roguelike.zip",
+    "members": [
+      "Sample.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/micro-roguelike",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "94117e63df4ad55ae425a109a447048a640accaa27f9ae2ab54e948f0d7d80cc"
+    ],
+    "rects": [
+      [
+        320,
+        116,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-18.png",
+    "style": "micro",
+    "note": "Two highlights describe each small tree crown. A gold line aligns with the bright square on the dark floor."
+  },
+  {
+    "id": "study-19",
+    "title": "Tree canopy",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/pixel-platformer",
+    "archive": "pixel-platformer.zip",
+    "members": [
+      "SampleA.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/pixel-platformer",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "a27a7effeac003a3c6014e1db2d4e3527e4942c72716d1296e00bd419a598ed0"
+    ],
+    "rects": [
+      [
+        300,
+        50,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "side",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-19.png",
+    "style": "cartoon",
+    "note": "Squared lobes overlap across a single green mass. Short lime marks skip most of the outline."
+  },
+  {
+    "id": "study-20",
+    "title": "Distant hills",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/pixel-platformer",
+    "archive": "pixel-platformer.zip",
+    "members": [
+      "SampleB.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/pixel-platformer",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "06bb9a3605bf5391ae910b4f8af056e09e7af3db8a1588a7a030f865edc3f233"
+    ],
+    "rects": [
+      [
+        125,
+        190,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "side",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-20.png",
+    "style": "platformer",
+    "note": "The misty tree silhouettes stop at a white cloud bank. The warm trunk cuts through both planes."
+  },
+  {
+    "id": "study-21",
+    "title": "Crosswalk",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/roguelike-modern-city",
+    "archive": "roguelike-modern-city.zip",
+    "members": [
+      "Sample.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/roguelike-modern-city",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "12538ff3918b577585ff3bfda08e959f43d2a4f97c17ac9aff48c09c570b28d5"
+    ],
+    "rects": [
+      [
+        252,
+        155,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-21.png",
+    "style": "urban",
+    "note": "Orange car and awning repeat across a cool grey street. The wheel shadows touch the road."
+  },
+  {
+    "id": "study-22",
+    "title": "Road junction",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-battle",
+    "archive": "tiny-battle.zip",
+    "members": [
+      "Sample.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-battle",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "03d4fbcc8a1f08be69a642d6f6bbcd7c19abc6cf7bb7498a2236420f323ce6af"
+    ],
+    "rects": [
+      [
+        300,
+        105,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-22.png",
+    "style": "strategy",
+    "note": "Broken lane marks stop at the T. Small dark bases separate shrubs from the grass."
+  },
+  {
+    "id": "study-23",
+    "title": "Stone doorway",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Sample.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "2b922fefcaa5728986e0b5c1fb901a51c3e571c39e6bed1a22fa1ffdf504370f"
+    ],
+    "rects": [
+      [
+        235,
+        85,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-23.png",
+    "style": "dungeon",
+    "note": "The bricks break at a dark arch. Two light crates stand out against a nearly plain floor."
+  },
+  {
+    "id": "study-24",
+    "title": "Snow course",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Sample.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "2c3379473f83adb24e63b3889d506aee005659971da958a9f99c95fae7868d7f"
+    ],
+    "rects": [
+      [
+        180,
+        66,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-24.png",
+    "style": "high-key",
+    "note": "Blue flags stay legible on snow. Thin pale blue runs mark the trail without competing with the skiers."
+  },
+  {
+    "id": "study-25",
+    "title": "Forest light",
+    "author": "Luis Zuno (ansimuz)",
+    "source_page": "https://opengameart.org/content/forest-background",
+    "archive": "parallax_forest_pack.zip",
+    "members": [
+      "parallax_forest_pack/layers/parallax-forest-back-trees.png",
+      "parallax_forest_pack/layers/parallax-forest-lights.png",
+      "parallax_forest_pack/layers/parallax-forest-middle-trees.png",
+      "parallax_forest_pack/layers/parallax-forest-front-trees.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/forest-background",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "2410e9c1741fc172f972dbfef1cf9d3a28f0356e293794353ee52f74e6f05cc2",
+      "0854e0828a67d29ec4c12136d35a1c7dd6760b1a61f49291cd2f8b8aa7376999",
+      "f3ebc63f0a92053e2e66b1cec67f1648e0b662b664bc24af543b300c22682368",
+      "a0e7092164181e6ed528a42c234241da488c26937e3d7992cac33437100db0aa"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "side",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-25.png",
+    "style": "atmospheric",
+    "note": "Trunks widen into joined shadow at ground level. Dither is concentrated where light filters between trees."
+  },
+  {
+    "id": "study-26",
+    "title": "Dusk",
+    "author": "Luis Zuno (ansimuz)",
+    "source_page": "https://opengameart.org/content/mountain-at-dusk-background",
+    "archive": "parallax_mountain_pack.zip",
+    "members": [
+      "parallax_mountain_pack/layers/parallax-mountain-bg.png",
+      "parallax_mountain_pack/layers/parallax-mountain-montain-far.png",
+      "parallax_mountain_pack/layers/parallax-mountain-mountains.png",
+      "parallax_mountain_pack/layers/parallax-mountain-trees.png",
+      "parallax_mountain_pack/layers/parallax-mountain-foreground-trees.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/mountain-at-dusk-background",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "dbe7e1c6fa0fe6c630797d410fc1542e229909940a08d1a63c341e894559de55",
+      "b979acfecb27133832f475a2930c0a24cf4a4f7af27d4a93e51ec44544e63411",
+      "43ab010e08cda6ec0aa448c57e4ac8368dcfc9c0353964c1f57ef562f8fe30cc",
+      "1eee173d04338010de36cd0014e5f5e71eaabb31b6716ce2f0eeb25b0cdf0c52",
+      "27c7d400bce84c0cccc05726d0a91f48adc7c33eeb537b2bcf1544530740c5d3"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        272,
+        160
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "side",
+    "scale": 272,
+    "palette": "mixed",
+    "path": "study-26.png",
+    "style": "painterly",
+    "note": "The sun is interrupted by flat cloud strips. A single pink mountain plane sits between muted distant peaks and dark pines."
+  },
+  {
+    "id": "study-27",
+    "title": "Inventory materials",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        128,
+        128
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 128,
+    "palette": "mixed",
+    "path": "study-27.png",
+    "style": "rpg",
+    "note": "White bevels hug just one side of the sword blades. The book spines and gem facets use the same light in much shorter runs."
   }
 ]

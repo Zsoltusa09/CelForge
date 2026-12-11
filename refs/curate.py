@@ -6,7 +6,7 @@ from zipfile import ZipFile
 from io import BytesIO
 import hashlib,json,sys
 OUT=Path(__file__).parent
-packs=[ZipFile(Path(sys.argv[1])/(p.rsplit('/',1)[1]+'.zip')) for p in PAGES]
+packs=[ZipFile(Path(sys.argv[1])/(p.rsplit('/',1)[1]+'.zip')) for p in PAGES[:4]]
 entries=[]
 sheet=Image.new("RGB",(640,12*52),"#343640")
 draw=ImageDraw.Draw(sheet)
@@ -40,5 +40,7 @@ for i,name in [(0,'License.txt'),(1,'License.txt'),(3,'PixelBurstFX_Lite/LICENSE
 notes=OUT/'notes.json'
 if notes.exists():
     for e,n in zip(entries,json.loads(notes.read_text()),strict=True):e['note']=n
+from styles import extend
+extend(entries, Path(sys.argv[1]))
 (OUT/'manifest.json').write_text(json.dumps(entries,indent=2)+'\n')
 sheet.save(OUT/'contact.png')

@@ -1,7 +1,7 @@
 import argparse,json
 from pathlib import Path
 p=argparse.ArgumentParser()
-for key in ('subject','action','view','scale','palette'):p.add_argument('--'+key)
+for key in ('subject','action','view','scale','palette','style'):p.add_argument('--'+key)
 p.add_argument('--limit',type=int,default=2)
 a=vars(p.parse_args());limit=a.pop('limit')
 entries=json.loads(Path(__file__).with_name('manifest.json').read_text())
