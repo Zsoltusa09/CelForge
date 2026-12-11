@@ -8,12 +8,12 @@ Draw a sprite, animate it, and fix a single frame with an AI agent or a native e
 
 | Choose your setup | Download |
 | --- | --- |
-| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://github.com/Zsoltusa09/Cel.Forge/releases/download/v0.1.0/Cel.Forge-Studio-linux-x86_64.tar.gz) |
-| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://github.com/Zsoltusa09/Cel.Forge/releases/download/v0.1.0/Cel.Forge-Headless-linux-x86_64.tar.gz) |
-| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://github.com/Zsoltusa09/Cel.Forge/releases/download/v0.1.0/draw-pixel-art.zip) |
-| Build or modify the program | [Source ZIP](https://github.com/Zsoltusa09/Cel.Forge/archive/refs/tags/v0.1.0.zip) |
+| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/Cel.Forge-Studio-linux-x86_64.tar.gz) |
+| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/Cel.Forge-Headless-linux-x86_64.tar.gz) |
+| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/draw-pixel-art.zip) |
+| Build or modify the program | [Source ZIP](https://github.com/Zsoltusa09/CelForge/archive/refs/tags/v0.1.0.zip) |
 
-[Release notes and SHA-256 checksums](https://github.com/Zsoltusa09/Cel.Forge/releases/tag/v0.1.0)
+[Release notes and SHA-256 checksums](https://github.com/Zsoltusa09/CelForge/releases/tag/v0.1.0)
 
 Cel.Forge runs locally without an API key. Your AI client handles model access and any provider charges. The skill teaches an agent how to plan poses, review motion and repair artwork. Install Studio or Headless for the drawing tools.
 
@@ -80,8 +80,8 @@ Open `heart.png` in an image viewer. With Studio, run `bin/celforge < .agents/sk
 Install [stable Rust](https://rustup.rs/). Linux x86-64 is tested. Windows and macOS builds are unverified.
 
 ```sh
-git clone https://github.com/Zsoltusa09/Cel.Forge.git
-cd Cel.Forge
+git clone https://github.com/Zsoltusa09/CelForge.git
+cd CelForge
 cargo build --locked --release --features editor
 cargo test --locked
 target/release/cel-editor examples/art/courier.cel
@@ -101,4 +101,4 @@ python3 -m venv .venv
 
 The code, drawing skill and original example artwork are available under the [MIT license](LICENSE). The twelve reference studies are CC0 assets by Kenney, Pixel Frog and ScrappyStudio. See the [contact sheet](refs/contact.png) and publisher notices under `refs/`. Dependency licenses accompany the Linux downloads.
 
-[Report a bug or suggest a feature](https://github.com/Zsoltusa09/Cel.Forge/issues). Include your OS, version and a minimal example with private paths and credentials removed.
+[Report a bug or suggest a feature](https://github.com/Zsoltusa09/CelForge/issues). Include your OS, version and a minimal example with private paths and credentials removed.
