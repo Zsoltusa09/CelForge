@@ -1,6 +1,6 @@
 ---
 name: draw-pixel-art
-description: Create, animate, review, or repair game-ready pixel art with CelForge. Use for sprites, icons, tiles, character cycles, and effects when native-size readability, intentional timing, and economical visual inspection matter.
+description: Create, animate, review, or repair game-ready pixel art with Cel.Forge. Use for sprites, icons, tiles, character cycles, and effects when native-size readability, intentional timing, and economical visual inspection matter.
 ---
 
 # Draw and animate pixel art
@@ -34,7 +34,7 @@ Use onion skin on adjacent poses to diagnose drift and broken arcs. Turn it off 
 
 ## Spend visual context on decisions
 
-Use the available CelForge CLI or MCP schema to discover exact commands. Batch one coherent change. Read revision, changed bounds, frame IDs and warnings. Request a real image after the silhouette pass, on an uncertain change and before delivery. Use one crop with a pixel of context for an edge repair, or one compact contact sheet for a pose comparison. Reuse an observed revision until its pixels or requested view change. If the image is too small for the client, request one integer-enlarged crop. For timing, use frame durations plus local playback, or a time-sampled strip including the wrap if playback is unavailable. A PNG path or a digest alone cannot establish that the agent saw the pixels.
+Use the available Cel.Forge CLI or MCP schema to discover exact commands. Batch one coherent change. Read revision, changed bounds, frame IDs and warnings. Request a real image after the silhouette pass, on an uncertain change and before delivery. Use one crop with a pixel of context for an edge repair, or one compact contact sheet for a pose comparison. Reuse an observed revision until its pixels or requested view change. If the image is too small for the client, request one integer-enlarged crop. For timing, use frame durations plus local playback, or a time-sampled strip including the wrap if playback is unavailable. A PNG path or a digest alone cannot establish that the agent saw the pixels.
 
 ## Finish and deliver
 

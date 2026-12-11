@@ -15,7 +15,7 @@ with tempfile.TemporaryDirectory() as d:
     proc=subprocess.Popen([ROOT/'target/release/cel-editor',p])
     try:
         for i in range(50):
-            if 'CelForge | courier' in subprocess.check_output(['xwininfo','-root','-tree'],text=True):break
+            if 'Cel.Forge | courier' in subprocess.check_output(['xwininfo','-root','-tree'],text=True):break
             time.sleep(.1)
         else:raise RuntimeError('window missing')
         click(600,30);time.sleep(.2);click(600,30) # play and pause

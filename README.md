@@ -1,6 +1,6 @@
-# CelForge
+# Cel.Forge
 
-Draw a sprite, animate it, and fix a single frame with an AI agent or a native editor. CelForge is a free, open-source Rust program with a pixel-art skill, a command-line interface, and a local MCP server. The editor and agent share the same layered project format.
+Draw a sprite, animate it, and fix a single frame with an AI agent or a native editor. Cel.Forge is a free, open-source Rust program with a pixel-art skill, a command-line interface, and a local MCP server. The editor and agent share the same layered project format.
 
 ![Six courier poses with a yellow satchel, a repeating tile and smoke animation](examples/art/overview.png)
 
@@ -8,28 +8,28 @@ Draw a sprite, animate it, and fix a single frame with an AI agent or a native e
 
 | Choose your setup | Download |
 | --- | --- |
-| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/CelForge-Studio-linux-x86_64.tar.gz) |
-| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/CelForge-Headless-linux-x86_64.tar.gz) |
-| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://github.com/Zsoltusa09/CelForge/releases/download/v0.1.0/draw-pixel-art.zip) |
-| Build or modify the program | [Source ZIP](https://github.com/Zsoltusa09/CelForge/archive/refs/tags/v0.1.0.zip) |
+| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://github.com/Zsoltusa09/Cel.Forge/releases/download/v0.1.0/Cel.Forge-Studio-linux-x86_64.tar.gz) |
+| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://github.com/Zsoltusa09/Cel.Forge/releases/download/v0.1.0/Cel.Forge-Headless-linux-x86_64.tar.gz) |
+| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://github.com/Zsoltusa09/Cel.Forge/releases/download/v0.1.0/draw-pixel-art.zip) |
+| Build or modify the program | [Source ZIP](https://github.com/Zsoltusa09/Cel.Forge/archive/refs/tags/v0.1.0.zip) |
 
-[Release notes and SHA-256 checksums](https://github.com/Zsoltusa09/CelForge/releases/tag/v0.1.0)
+[Release notes and SHA-256 checksums](https://github.com/Zsoltusa09/Cel.Forge/releases/tag/v0.1.0)
 
-CelForge runs locally without an API key. Your AI client handles model access and any provider charges. The skill teaches an agent how to plan poses, review motion and repair artwork. Install Studio or Headless for the drawing tools.
+Cel.Forge runs locally without an API key. Your AI client handles model access and any provider charges. The skill teaches an agent how to plan poses, review motion and repair artwork. Install Studio or Headless for the drawing tools.
 
 ## Play your first animation
 
 In the folder where you downloaded Studio, run these commands.
 
 ```sh
-tar -xzf CelForge-Studio-linux-x86_64.tar.gz
-cd CelForge
+tar -xzf Cel.Forge-Studio-linux-x86_64.tar.gz
+cd Cel.Forge
 bin/cel-editor examples/art/courier.cel
 ```
 
 Press **Space** to play. Click frame **f3** to pause there. Click **Layer** until the title shows **satchel**, select a color and draw. **Save** writes the editable project. **Export** creates a PNG, animated PNG, and trimmed sprite sheet with JSON alongside it.
 
-![CelForge desktop editor showing the courier and timeline](results/editor.png)
+![Cel.Forge desktop editor showing the courier and timeline](results/editor.png)
 
 | Action | Control |
 | --- | --- |
@@ -42,7 +42,7 @@ Press **Space** to play. Click frame **f3** to pause there. Click **Layer** unti
 
 ## Connect an AI agent
 
-For Headless, extract the archive with `tar -xzf CelForge-Headless-linux-x86_64.tar.gz` and enter `CelForge`. From either extracted folder, register the server with Codex CLI.
+For Headless, extract the archive with `tar -xzf Cel.Forge-Headless-linux-x86_64.tar.gz` and enter `Cel.Forge`. From either extracted folder, register the server with Codex CLI.
 
 ```sh
 codex mcp add celforge -- "$PWD/bin/celforge" mcp
@@ -55,7 +55,7 @@ For other MCP clients, choose **stdio**, set the command to the absolute path to
 
 Try this prompt with Studio.
 
-> Use $draw-pixel-art and CelForge. Open examples/art/courier-before.cel. Show me the six poses. On frame f3 only, move the bright buckle pixel one pixel left on the satchel and restore the fabric. Show me a close-up and save the result as repaired.cel. Export it with prefix repaired.
+> Use $draw-pixel-art and Cel.Forge. Open examples/art/courier-before.cel. Show me the six poses. On frame f3 only, move the bright buckle pixel one pixel left on the satchel and restore the fabric. Show me a close-up and save the result as repaired.cel. Export it with prefix repaired.
 
 The four tools are **edit** for projects and transactions, **inspect** for changes and help, **view** for PNGs and pose strips, and **export** for game assets. A client with image support can inspect the actual rendered pixels.
 
@@ -80,8 +80,8 @@ Open `heart.png` in an image viewer. With Studio, run `bin/celforge < .agents/sk
 Install [stable Rust](https://rustup.rs/). Linux x86-64 is tested. Windows and macOS builds are unverified.
 
 ```sh
-git clone https://github.com/Zsoltusa09/CelForge.git
-cd CelForge
+git clone https://github.com/Zsoltusa09/Cel.Forge.git
+cd Cel.Forge
 cargo build --locked --release --features editor
 cargo test --locked
 target/release/cel-editor examples/art/courier.cel
@@ -101,4 +101,4 @@ python3 -m venv .venv
 
 The code, drawing skill and original example artwork are available under the [MIT license](LICENSE). The twelve reference studies are CC0 assets by Kenney, Pixel Frog and ScrappyStudio. See the [contact sheet](refs/contact.png) and publisher notices under `refs/`. Dependency licenses accompany the Linux downloads.
 
-[Report a bug or suggest a feature](https://github.com/Zsoltusa09/CelForge/issues). Include your OS, version and a minimal example with private paths and credentials removed.
+[Report a bug or suggest a feature](https://github.com/Zsoltusa09/Cel.Forge/issues). Include your OS, version and a minimal example with private paths and credentials removed.

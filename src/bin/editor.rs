@@ -42,7 +42,7 @@ fn main() -> Result<(), String> {
     let mut disk = p.rev;
     let mut hist = History::default();
     let mut win =
-        Window::new("CelForge", W, H, WindowOptions::default()).map_err(|e| e.to_string())?;
+        Window::new("Cel.Forge", W, H, WindowOptions::default()).map_err(|e| e.to_string())?;
     win.set_target_fps(60);
     let (mut fi, mut li, mut col) = (0, 0, 1usize.min(p.state.palette.len() - 1));
     let mut zoom = ((H - TOP - 92) / p.state.h).clamp(1, 16) as i32;
@@ -277,7 +277,7 @@ fn main() -> Result<(), String> {
             }
         }
         win.set_title(&format!(
-            "CelForge | {} | {} / {} | {} {} | {} | Space play · Tab layer · S save · X export",
+            "Cel.Forge | {} | {} / {} | {} {} | {} | Space play · Tab layer · S save · X export",
             s.id,
             s.frames[fi].id,
             s.layers[li].id,

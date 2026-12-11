@@ -6,7 +6,7 @@ def fetch(i,dest):
     site=PAGES[i]
     client=net.build_opener(net.HTTPCookieProcessor(http.cookiejar.CookieJar()))
     def get(url, data=None, referer=site):
-        return client.open(net.Request(url,data=data,headers={"Referer":referer,"User-Agent":"CelForge reference fetch"}),timeout=30).read()
+        return client.open(net.Request(url,data=data,headers={"Referer":referer,"User-Agent":"Cel.Forge reference fetch"}),timeout=30).read()
     page=get(site).decode()
     if i<2:
         key=re.search("data-download-id='(.*?)'",page)[1]

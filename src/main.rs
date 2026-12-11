@@ -338,7 +338,7 @@ fn handle(session: &mut Session, msg: &Value, mcp: bool) -> Option<Value> {
     let id = msg.get("id")?;
     let result = match msg["method"].as_str().unwrap_or("") {
         "initialize" => {
-            json!({"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":"CelForge","version":env!("CARGO_PKG_VERSION")}})
+            json!({"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":"Cel.Forge","version":env!("CARGO_PKG_VERSION")}})
         }
         "ping" => json!({}),
         "tools/list" => {
