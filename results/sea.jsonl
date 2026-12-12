@@ -1,0 +1,6 @@
+{"rev":0}
+{"changed":true,"dirty":[0,0,48,48],"frame_count":24,"handle":"1-1","path":"sea-review.png","rev":1,"view":{"columns":4,"diagnostics":{"skipped":["contact","bones"],"total":2,"warnings":[["f2","possible_hold"],["f20","possible_hold"]]},"mode":"review","poses":[["f1",83],["f5",84],["f7",83],["f8",84],["f9",83],["f13",83],["f15",83],["f24",83]]}}
+{"rev":1}
+{"rev":1}
+{"handle":"1-2","path":"sea-close.png","rev":1,"view":{"background":null,"frame":"f9","rect":[0,0,48,48],"scale":8}}
+{"calls":5,"engine_us":15630,"hits":0,"model_tokens":null,"png_bytes":53172,"request_bytes":6315,"response_bytes":489}

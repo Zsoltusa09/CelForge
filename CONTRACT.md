@@ -41,3 +41,45 @@ The inclusive range applies to existing frames. Pixel transforms visit each expl
 Choose none, full, crop, sheet, sampled or auto. Auto crops to the receipt's changed-pixel bounds and otherwise uses a full view. Request a full view explicitly at a silhouette checkpoint. Full and crop support integer scale, RGB background and frame selection. A pose sheet has native pixels and associated frame IDs/durations. A sampled strip distributes observations over a complete duration including the seam. Text-only occupancy has no aesthetic grade. A matching client, handle, revision and identical encoded pixels/parameters permit suppression; `repeat:true` requests redelivery.
 
 MCP puts PNG bytes in a typed image block alongside a short text receipt. CLI delivers a file path; pass `path` to choose it. Export takes a `prefix` and writes the first-frame PNG, full-source APNG, horizontally packed trimmed PNG sheet and JSON. Empty frames occupy one transparent texel. Rectangles, offsets, source sizes, pivots, frame exposures, tags and direction permit exact reconstruction. APNG uses full frames, source blend, no disposal and ms/1000 delay, with one play for one-shot and zero for looping. Ping-pong APNG expands the playback sequence; the editable atlas keeps one entry per authored frame. Optional `floor` path and signed `stride` produce a travelling-floor proof. The project is saved separately.
+
+## Production tools in 0.2.0
+
+CLI JSON lines and MCP accept the same verbs. `inspect` with `help` set to `studio`, `presets` or `brush` returns the short syntax. For script form use one command per line, with no spaces inside a JSON argument. Use structured ops for free text. Colors can be indices or palette names.
+
+| Operation | Behavior |
+|---|---|
+| `at frame layer` | Switch to an existing target inside the batch, resetting selection and mask. Excludes range mode. |
+| `timeline count fps` | From a single starting pose, create up to 128 independent frames. Round cumulative milliseconds, supporting 1–120 fps. |
+| `note name text` | Save up to 512 bytes of project memory per key. Notes are part of the shared file. |
+| `clip name [ops]` | Save up to 128 reusable commands without nesting or target switches. Use structured JSON. |
+| `use name` or `bake name` | Execute a stored recipe on the current target. Rolls back with the enclosing batch. |
+| `anchor name x y` or `pose name x y` | Key a canvas point at the current frame. Keys interpolate linearly over elapsed exposure and hold outside the keyed interval. |
+| `preset name action x y dx dy` | Replace a track with a scaled gesture. Try breath, walk, run, jump, turn, sit, stand, reach, hug, wave, blink, talk or react. Each describes a single moving landmark. |
+| `follow name` | Set each cel offset to the point displacement from the first pose. Start with zero offsets. |
+| `limb a b radius color` | Join two tracks with a taper. Draw joints, hands, shading and overlaps separately. |
+| `bone a b length` | Flag length errors greater than 1 px. Each start name has one comparison. |
+| `contact name floorY speed` | Test explicitly keyed consecutive plants against horizontal speed in px/s. Gaps release the foot. |
+| `wind acceleration`, `gust startMs endMs peak` | Signed horizontal forcing with additive half-sine gusts. Time arguments range from 0 to 8192 ms. |
+| `obstacle x y w h` | Register a rectangle that stops a chain. |
+| `chain name length radius stiffness damping color` | Draw a hanging tapered lock from a keyed root, using a lateral spring at 120 Hz. Positive wind blows right. Try 74 and 14 for stiffness and damping. |
+| `particles kind x y count speed lifetimeMs seed color` | Seeded burst, rain, snow, leaves, dust, smoke, fire, magic or water. Burst is finite. Other emitters cycle. |
+| `glow name radius from to` | Remap one index within a moving circle around a track, across the target layer. |
+| `reset weather`, `reset rig`, `reset clips` | Clear the specified controls without erasing baked pixels. Clear clips before reordering palette indices. |
+
+Follow, limb, chain, glow and particles operate across the whole timeline immediately. Use a fresh independent layer, clear selections and set the environmental controls and all keys first. Undo or clear the generated art before repeating a bake. Changing a control alone leaves baked artwork intact. A preset describes one path, so check poses by eye. Full-body inverse kinematics, cloth meshes, vertical forces, automatic occlusion, relighting of arbitrary images and sliding collisions are outside this model.
+
+### Drawing
+
+- `curve x y controlX controlY endX endY color` draws a connected quadratic curve. `taper x y endX endY radius color` narrows toward its endpoint.
+- `cluster x y radius seed color` groups nine small ellipses. `texture from percent seed color` remaps a seeded fraction of the chosen index.
+- `variant newStamp sourceStamp x|y` mirrors a stamp. `scatter stamp x y w h count seed` samples up to 4096 origins with replacement. Keep clearance for the stamp footprint.
+- `rimlight dx dy color` colors a foreground edge with empty space toward that offset. `shade dx dy color` tests the opposite direction. `shadow dx dy color` draws shifted ink into empty pixels on the same cel. `light x y radius from to` remaps a circular area.
+- Drawing tools respect the selection and mask. Pixel buffers are bounded by the original document limits. Split large productions into shots.
+
+### Observation and storage
+
+Use `{"tool":"inspect","summary":true}` for project notes and available names. Set `diagnostics:true` for up to 32 suspected problems and skipped checks. Set `metrics:true` for session counters since opening or creating a project. Bytes count normalized tool JSON and PNG payloads, excluding transport wrappers. Metrics omit their own query. Model usage is unknown to the engine. With `compact:true`, long frame lists become counts and receipts omit verbose bounds by frame, targets and verb lists. Use `since` for detailed changes.
+
+View modes `review`, `motion`, `difference` and `lighting` produce a native sheet of up to 2–12 poses. Endpoints are retained, then temporal coverage, pixel change and warning severity guide selection. Motion shows magenta anchor dots. Difference shows changes from the immediately preceding authored frame and marks removals pink. Lighting shows greyscale. The sheet includes at most four warnings in the metadata. Flash, hold, loop and clipping warnings are heuristic. Clipping checks offset cels, not paint already lost at a canvas edge. A fresh client should use a fresh client ID. Matching handles may suppress identical bytes across revisions. Repeat forces delivery. Optional `speed` in px/s on floor export takes precedence over legacy stride.
+
+Projects with studio metadata save as version 2. Version 1 opens with empty notes and tracks. Use this build to reopen v2 files. Existing downstream game formats contain baked artwork only. Keep a project before baking if you need to change the source pose.

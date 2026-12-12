@@ -1,3 +1,3 @@
-cbc4f8b4a0c53de73cacc90ffb5f86121b993bad8e51522b68c16304d606f572  Cel.Forge-Headless-linux-x86_64.tar.gz
-0950427d7946704209ee547e94f3c127abd2ba4e35a1ccb4fc1b5cf5bc586e2f  Cel.Forge-Studio-linux-x86_64.tar.gz
-359c0575a025e5e9317077cddd806d0db4d76bc07be7b15c6326dca8142aa603  draw-pixel-art.zip
+ec63c356def07be3db15e2687a239ab46bab9d3afeccb3436dcd49570d5dcf60  Cel.Forge-Headless-linux-x86_64.tar.gz
+37e925ae2936ca7e65e11774fe8e3ccfa9ca467176be1b0dec8371006e62e5b4  Cel.Forge-Studio-linux-x86_64.tar.gz
+d827082ba8034781484344381c180a53452b0acf1829f45b1a99ab9a0d4df1cc  draw-pixel-art.zip

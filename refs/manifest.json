@@ -33,7 +33,14 @@
     "palette": "one-bit",
     "path": "study-01.png",
     "note": "Two triangular holes beneath the top beam separate both braces from the narrow central post.",
-    "style": "one-bit"
+    "style": "one-bit",
+    "tags": [
+      "icon",
+      "micro",
+      "one-bit",
+      "side",
+      "still"
+    ]
   },
   {
     "id": "study-02",
@@ -69,7 +76,14 @@
     "palette": "one-bit",
     "path": "study-02.png",
     "note": "Two bright tips rise above a shared horizontal base with a dark notch between them.",
-    "style": "one-bit"
+    "style": "one-bit",
+    "tags": [
+      "icon",
+      "micro",
+      "one-bit",
+      "side",
+      "still"
+    ]
   },
   {
     "id": "study-03",
@@ -105,7 +119,14 @@
     "palette": "one-bit",
     "path": "study-03.png",
     "note": "The brightest central block is larger than each of the surrounding detached flecks.",
-    "style": "one-bit"
+    "style": "one-bit",
+    "tags": [
+      "icon",
+      "micro",
+      "one-bit",
+      "side",
+      "still"
+    ]
   },
   {
     "id": "study-04",
@@ -153,7 +174,14 @@
     "palette": "one-bit",
     "path": "study-04.png",
     "note": "The left lobe retains its dark hole. The right edge changes while the broad central mass stays aligned.",
-    "style": "one-bit"
+    "style": "one-bit",
+    "tags": [
+      "creature",
+      "idle",
+      "micro",
+      "one-bit",
+      "side"
+    ]
   },
   {
     "id": "study-05",
@@ -189,7 +217,14 @@
     "palette": "limited",
     "path": "study-05.png",
     "note": "Two pale flower centers sit on a diagonal across the green field, with dark leaves on the opposite diagonal.",
-    "style": "tile"
+    "style": "tile",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "tile"
+    ]
   },
   {
     "id": "study-06",
@@ -225,7 +260,14 @@
     "palette": "limited",
     "path": "study-06.png",
     "note": "The crown narrows to a single trunk below the darkest band. Its brightest cluster sits inside the upper crown.",
-    "style": "tile"
+    "style": "tile",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "tile"
+    ]
   },
   {
     "id": "study-07",
@@ -261,7 +303,13 @@
     "palette": "limited",
     "path": "study-07.png",
     "note": "The large cap has a broad pale patch above a short stem. A smaller mushroom repeats the profile lower right.",
-    "style": "tile"
+    "style": "tile",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "tile"
+    ]
   },
   {
     "id": "study-08",
@@ -297,7 +345,13 @@
     "palette": "limited",
     "path": "study-08.png",
     "note": "The horizontal rail runs behind a brighter upright. Dark pixels under the rail keep both shapes legible.",
-    "style": "tile"
+    "style": "tile",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "tile"
+    ]
   },
   {
     "id": "study-09",
@@ -423,7 +477,15 @@
     "palette": "limited",
     "path": "study-09.png",
     "note": "The red headband tail extends to the left on the compressed poses. The feet alternately separate and draw beneath the head.",
-    "style": "chibi"
+    "style": "chibi",
+    "tags": [
+      "anatomy",
+      "character",
+      "chibi",
+      "run",
+      "side",
+      "sprite"
+    ]
   },
   {
     "id": "study-10",
@@ -541,7 +603,15 @@
     "palette": "limited",
     "path": "study-10.png",
     "note": "The mask keeps its paired dark vertical bars as the body rises. The feet occupy a narrow band while the upper edge shifts.",
-    "style": "chibi"
+    "style": "chibi",
+    "tags": [
+      "anatomy",
+      "character",
+      "chibi",
+      "idle",
+      "side",
+      "sprite"
+    ]
   },
   {
     "id": "study-11",
@@ -627,7 +697,14 @@
     "palette": "fire",
     "path": "study-11.png",
     "note": "A compact hot center gives way to separated radial spokes, then isolated warm flecks on the same rays.",
-    "style": "vfx"
+    "style": "vfx",
+    "tags": [
+      "burst",
+      "effect",
+      "side",
+      "sprite",
+      "vfx"
+    ]
   },
   {
     "id": "study-12",
@@ -721,7 +798,14 @@
     "palette": "fire",
     "path": "study-12.png",
     "note": "The bright inner edge traces an arc before the left end recedes. A small isolated ember follows the broad right-hand sweep.",
-    "style": "vfx"
+    "style": "vfx",
+    "tags": [
+      "burst",
+      "effect",
+      "side",
+      "sprite",
+      "vfx"
+    ]
   },
   {
     "id": "study-13",
@@ -758,7 +842,15 @@
     "palette": "mixed",
     "path": "study-13.png",
     "style": "limited",
-    "note": "The unbroken blue moat encloses a dense wall pattern. Red roof tiles point to the single entrance."
+    "note": "The unbroken blue moat encloses a dense wall pattern. Red roof tiles point to the single entrance.",
+    "tags": [
+      "architecture",
+      "environment",
+      "limited",
+      "overhead",
+      "scene",
+      "still"
+    ]
   },
   {
     "id": "study-14",
@@ -795,7 +887,14 @@
     "palette": "mixed",
     "path": "study-14.png",
     "style": "interior",
-    "note": "Three identical stool tops establish scale. A gap between them and the pale walls keeps the floor open."
+    "note": "Three identical stool tops establish scale. A gap between them and the pale walls keeps the floor open.",
+    "tags": [
+      "environment",
+      "interior",
+      "overhead",
+      "scene",
+      "still"
+    ]
   },
   {
     "id": "study-15",
@@ -832,7 +931,15 @@
     "palette": "mixed",
     "path": "study-15.png",
     "style": "minimal",
-    "note": "The two bright figures contrast with dark empty air. Only the upper rim of each ledge stays continuous."
+    "note": "The two bright figures contrast with dark empty air. Only the upper rim of each ledge stays continuous.",
+    "tags": [
+      "environment",
+      "lighting",
+      "minimal",
+      "scene",
+      "side",
+      "still"
+    ]
   },
   {
     "id": "study-16",
@@ -869,7 +976,14 @@
     "palette": "mixed",
     "path": "study-16.png",
     "style": "night",
-    "note": "Brickwork changes direction at the junction. The warm figure reads against a much darker version of the same hue."
+    "note": "Brickwork changes direction at the junction. The warm figure reads against a much darker version of the same hue.",
+    "tags": [
+      "environment",
+      "night",
+      "overhead",
+      "scene",
+      "still"
+    ]
   },
   {
     "id": "study-17",
@@ -906,7 +1020,14 @@
     "palette": "mixed",
     "path": "study-17.png",
     "style": "isometric",
-    "note": "Parallel grain follows each beam separately. Pale post collars punctuate the diagonal deck edge."
+    "note": "Parallel grain follows each beam separately. Pale post collars punctuate the diagonal deck edge.",
+    "tags": [
+      "environment",
+      "isometric",
+      "material",
+      "scene",
+      "still"
+    ]
   },
   {
     "id": "study-18",
@@ -943,7 +1064,15 @@
     "palette": "mixed",
     "path": "study-18.png",
     "style": "micro",
-    "note": "Two highlights describe each small tree crown. A gold line aligns with the bright square on the dark floor."
+    "note": "Two highlights describe each small tree crown. A gold line aligns with the bright square on the dark floor.",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "scene",
+      "still"
+    ]
   },
   {
     "id": "study-19",
@@ -980,7 +1109,15 @@
     "palette": "mixed",
     "path": "study-19.png",
     "style": "cartoon",
-    "note": "Squared lobes overlap across a single green mass. Short lime marks skip most of the outline."
+    "note": "Squared lobes overlap across a single green mass. Short lime marks skip most of the outline.",
+    "tags": [
+      "cartoon",
+      "environment",
+      "plants",
+      "scene",
+      "side",
+      "still"
+    ]
   },
   {
     "id": "study-20",
@@ -1017,7 +1154,15 @@
     "palette": "mixed",
     "path": "study-20.png",
     "style": "platformer",
-    "note": "The misty tree silhouettes stop at a white cloud bank. The warm trunk cuts through both planes."
+    "note": "The misty tree silhouettes stop at a white cloud bank. The warm trunk cuts through both planes.",
+    "tags": [
+      "environment",
+      "plants",
+      "platformer",
+      "scene",
+      "side",
+      "still"
+    ]
   },
   {
     "id": "study-21",
@@ -1054,7 +1199,14 @@
     "palette": "mixed",
     "path": "study-21.png",
     "style": "urban",
-    "note": "Orange car and awning repeat across a cool grey street. The wheel shadows touch the road."
+    "note": "Orange car and awning repeat across a cool grey street. The wheel shadows touch the road.",
+    "tags": [
+      "environment",
+      "overhead",
+      "scene",
+      "still",
+      "urban"
+    ]
   },
   {
     "id": "study-22",
@@ -1091,7 +1243,14 @@
     "palette": "mixed",
     "path": "study-22.png",
     "style": "strategy",
-    "note": "Broken lane marks stop at the T. Small dark bases separate shrubs from the grass."
+    "note": "Broken lane marks stop at the T. Small dark bases separate shrubs from the grass.",
+    "tags": [
+      "environment",
+      "overhead",
+      "scene",
+      "still",
+      "strategy"
+    ]
   },
   {
     "id": "study-23",
@@ -1128,7 +1287,16 @@
     "palette": "mixed",
     "path": "study-23.png",
     "style": "dungeon",
-    "note": "The bricks break at a dark arch. Two light crates stand out against a nearly plain floor."
+    "note": "The bricks break at a dark arch. Two light crates stand out against a nearly plain floor.",
+    "tags": [
+      "dungeon",
+      "environment",
+      "lighting",
+      "material",
+      "overhead",
+      "scene",
+      "still"
+    ]
   },
   {
     "id": "study-24",
@@ -1165,7 +1333,15 @@
     "palette": "mixed",
     "path": "study-24.png",
     "style": "high-key",
-    "note": "Blue flags stay legible on snow. Thin pale blue runs mark the trail without competing with the skiers."
+    "note": "Blue flags stay legible on snow. Thin pale blue runs mark the trail without competing with the skiers.",
+    "tags": [
+      "environment",
+      "high-key",
+      "overhead",
+      "scene",
+      "still",
+      "weather"
+    ]
   },
   {
     "id": "study-25",
@@ -1208,7 +1384,15 @@
     "palette": "mixed",
     "path": "study-25.png",
     "style": "atmospheric",
-    "note": "Trunks widen into joined shadow at ground level. Dither is concentrated where light filters between trees."
+    "note": "Trunks widen into joined shadow at ground level. Dither is concentrated where light filters between trees.",
+    "tags": [
+      "atmospheric",
+      "environment",
+      "lighting",
+      "scene",
+      "side",
+      "still"
+    ]
   },
   {
     "id": "study-26",
@@ -1253,7 +1437,15 @@
     "palette": "mixed",
     "path": "study-26.png",
     "style": "painterly",
-    "note": "The sun is interrupted by flat cloud strips. A single pink mountain plane sits between muted distant peaks and dark pines."
+    "note": "The sun is interrupted by flat cloud strips. A single pink mountain plane sits between muted distant peaks and dark pines.",
+    "tags": [
+      "environment",
+      "lighting",
+      "painterly",
+      "scene",
+      "side",
+      "still"
+    ]
   },
   {
     "id": "study-27",
@@ -1290,6 +1482,6496 @@
     "palette": "mixed",
     "path": "study-27.png",
     "style": "rpg",
-    "note": "White bevels hug just one side of the sword blades. The book spines and gem facets use the same light in much shorter runs."
+    "note": "White bevels hug just one side of the sword blades. The book spines and gem facets use the same light in much shorter runs.",
+    "tags": [
+      "front",
+      "inventory",
+      "lighting",
+      "material",
+      "rpg",
+      "scene",
+      "still"
+    ]
+  },
+  {
+    "id": "study-28",
+    "title": "Grass",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0001.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "cf3b3df8669e621af90944fb3155b15f13adf203dda464e6149d7318f3660713"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-28.png",
+    "style": "tiny-town",
+    "note": "Short dark blades sit in scattered groups",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-29",
+    "title": "Ochre fir",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0003.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "05ae1d16efd39ec9ec7315d8dba74f3aa85d4a75780f768cbca584dc96e1d2f2"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-29.png",
+    "style": "tiny-town",
+    "note": "Wide roots anchor a narrow orange tip",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-30",
+    "title": "Fir",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0004.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "5de3dff614fb984dedcbfb7551d13a984f66d5a0a835df3048b51bc7cfddba57"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-30.png",
+    "style": "tiny-town",
+    "note": "Dark triangular steps stay readable on green",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-31",
+    "title": "Round bush",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0005.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "5c09569d7e0351146e194d9beb7b573e0869978334cc9e093a57dea8705e81da"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-31.png",
+    "style": "tiny-town",
+    "note": "A short dark base flattens the crown",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-32",
+    "title": "Shoot",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0017.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "6510f793c7dab1b8307dd23e795ce9c680c1ca0b220c9749c37d5705e2aae70e"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-32.png",
+    "style": "tiny-town",
+    "note": "Two hanging leaves share one bent stalk",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-33",
+    "title": "Evergreen",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0028.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "a8b6bdb8954e01dbe6abebaec6d3eedf4fcfeb825b7d982ed488c57a573fdaac"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-33.png",
+    "style": "tiny-town",
+    "note": "Vertical green patches describe a tapered crown",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-34",
+    "title": "Path",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0043.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "1e4364629573e4cf27c3ce616e3003cf1a3fd5ba2928bc46b2aa47070b0a0d41"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-34.png",
+    "style": "tiny-town",
+    "note": "Light slabs leave green seams at the corners",
+    "tags": [
+      "environment",
+      "lighting",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-35",
+    "title": "Slate roof",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0048.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "7362f4df34b78d83fa8960f193bc15a3efc392c9d5ae7b4e308647051353969a"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-35.png",
+    "style": "tiny-town",
+    "note": "The eave shadow separates two blue roof bands",
+    "tags": [
+      "architecture",
+      "environment",
+      "lighting",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-36",
+    "title": "Window",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0051.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "8b6383707b4648aef99273bab8be3623866cc2781f9793ca8335c61513381eeb"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-36.png",
+    "style": "tiny-town",
+    "note": "Pale vertical sides frame a black opening",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-37",
+    "title": "Clay roof",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0053.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "3d2d467efe3e81b6a0cd75d7260efc675a1833ebf31dd404f1a16622c63c62de"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-37.png",
+    "style": "tiny-town",
+    "note": "Alternating rounded tabs break a horizontal stripe",
+    "tags": [
+      "architecture",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-38",
+    "title": "Gable",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0063.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "516b1ad058739d1b8fc0872624e58c376f673a06be23ec6b9df4f101a6bced7b"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-38.png",
+    "style": "tiny-town",
+    "note": "Diagonal strips frame a central pale triangle",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-39",
+    "title": "Ridge",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0067.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "48919b108e67e1601e12b737e026c1c73e6f95fa1f1231483efe23f31e125cec"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-39.png",
+    "style": "tiny-town",
+    "note": "The bright lower triangle lifts the terracotta roof",
+    "tags": [
+      "architecture",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-40",
+    "title": "Gate wall",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0072.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "ff633e7a44d17849da050def1d96ebd431aa05147ac96938c3c5e1286d66b646"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-40.png",
+    "style": "tiny-town",
+    "note": "The short dark seam is inset from the edge",
+    "tags": [
+      "architecture",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-41",
+    "title": "Arch",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0078.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "fe06ebf43b8efaec63c05bd9f690f2c36a33bd9eba327fc721d445e4f6745f2e"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-41.png",
+    "style": "tiny-town",
+    "note": "The dark interior stays open to the bottom",
+    "tags": [
+      "architecture",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-42",
+    "title": "Sign",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0083.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "07b9cf1d4c066f91979688db542bb7fbca663608c98e596a0882d9c3838324a8"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-42.png",
+    "style": "tiny-town",
+    "note": "Two bright planks share a narrow post",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-43",
+    "title": "Crate",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0084.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "a652e2b1fbf1cff607f83db9c810a9fa65c794c55bebef5cb07658d960b6b219"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-43.png",
+    "style": "tiny-town",
+    "note": "The inset rectangle makes a raised frame",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-44",
+    "title": "Door",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0085.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "7ca5d76ab45b5aa9be4f19c9953e3bee4b64822642f47a4c9b8bd3f94ab6f737"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-44.png",
+    "style": "tiny-town",
+    "note": "A dark brown inset leaves a narrow orange rim",
+    "tags": [
+      "architecture",
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-45",
+    "title": "Coin",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0093.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "d432578df64a8e4cc5cefe559129badefd30a9e9ad988eef6e1470bba7eb9fc1"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-45.png",
+    "style": "tiny-town",
+    "note": "A pale upper corner interrupts the dark rim",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-46",
+    "title": "Pot",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0094.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e513be719af08aa8e365bc6a731b950bb76feed4da04ef41836ffbaa4e387b15"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-46.png",
+    "style": "tiny-town",
+    "note": "A bright belly sits below a horizontal lip",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-47",
+    "title": "Banner",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0095.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "4e67c3f041644af772b07705741d68ae4efee4b7ab642b64797b64c9ef1556e7"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-47.png",
+    "style": "tiny-town",
+    "note": "The light centre draws attention inside the red border",
+    "tags": [
+      "environment",
+      "lighting",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-48",
+    "title": "Ladder",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0103.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "af835af3f3f517b324cd363460cef7eeff4f97d6db834627e6c945d2c92d87aa"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-48.png",
+    "style": "tiny-town",
+    "note": "Repeated bright rungs stop at dark rails",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-49",
+    "title": "Well",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0104.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "3befce5d6373d4315f35eeed22752bb1cf7a2ab5d008ce26dd6b4aebbb278978"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-49.png",
+    "style": "tiny-town",
+    "note": "Blue water contrasts with the timber top",
+    "tags": [
+      "environment",
+      "material",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-50",
+    "title": "Log",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0106.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "f915896f745a28497de7c86602b64b0a3bcabb7821103965926ea768b5476b18"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-50.png",
+    "style": "tiny-town",
+    "note": "A round end cap interrupts the long horizontal grain",
+    "tags": [
+      "environment",
+      "material",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-51",
+    "title": "Barrel",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0107.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "a6783dabf3053b2a00c58fa7a8d7ff27b0ffdd08dcbe695b1ec82d0c2d312154"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-51.png",
+    "style": "tiny-town",
+    "note": "Dark horizontal bands turn around the orange body",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-52",
+    "title": "Pick",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-town",
+    "archive": "tiny-town.zip",
+    "members": [
+      "Tiles/tile_0115.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-town",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "3a2c43fb289410ebbe9a4301a664fdb3694583fc338743e0f9ecdb523db9bad3"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-52.png",
+    "style": "tiny-town",
+    "note": "The narrow handle meets a broad curved head",
+    "tags": [
+      "anatomy",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-town"
+    ]
+  },
+  {
+    "id": "study-53",
+    "title": "Relief",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0007.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "883ba3a3fb022b373db047b9dd19ae67f2611e584190a82d45d2b8d3f21dfad2"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-53.png",
+    "style": "tiny-dungeon",
+    "note": "Nested dark angles sink the central face",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-54",
+    "title": "Split stone",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0008.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "23721149763a8fd6071857c19e01d0967c769e80ae89bbe968bc88a4816fc4f5"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-54.png",
+    "style": "tiny-dungeon",
+    "note": "A thin accent travels down the centre crack",
+    "tags": [
+      "environment",
+      "material",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-55",
+    "title": "Niche",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0009.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "c8b7b183b0750dca16581173d7de4862ee01e937b1c414de526da5b75574adff"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-55.png",
+    "style": "tiny-dungeon",
+    "note": "A stepped top encloses a nearly black recess",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-56",
+    "title": "Rubble",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0012.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "dddf38ef416861eb38c499eaf8fdeb62051b577d5e33699fd42b46a198bec5f9"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-56.png",
+    "style": "tiny-dungeon",
+    "note": "Unequal dark shapes overlap across a small footprint",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-57",
+    "title": "Skull carving",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0019.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "77031b04b17129b8142c6ca80dc10d265fb94c39a443f17ecfb2e48d9a7c2a16"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-57.png",
+    "style": "tiny-dungeon",
+    "note": "Dark paired sockets sit above a tiny jaw",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-58",
+    "title": "Chips",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0024.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "3f4d77da84e948836c16d2c81f2812b7805e76147921f0ea9f047705f709a62a"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-58.png",
+    "style": "tiny-dungeon",
+    "note": "Small grey pieces cluster round a broken corner",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-59",
+    "title": "Torch",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0029.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "9a448977535c4af375b3db4800112ecde93e0d794b393e0cacf1dd82b4d9f971"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-59.png",
+    "style": "tiny-dungeon",
+    "note": "A yellow core narrows inside the red edge",
+    "tags": [
+      "effect",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-60",
+    "title": "Lit pedestal",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0032.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "82ee687a8c6b7929ad25f4f9497a2e96b54b00c68cf174c405b77b74b456df33"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-60.png",
+    "style": "tiny-dungeon",
+    "note": "Cyan light sits on a dark blue stone base",
+    "tags": [
+      "environment",
+      "lighting",
+      "material",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-61",
+    "title": "Floor",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0042.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "8dc63d1b4fc05e9ef0dc5ad22788e49e4b37477d4e85de2c2e420d22fe4cd958"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-61.png",
+    "style": "tiny-dungeon",
+    "note": "Alternating warm squares interrupt a pale field",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-62",
+    "title": "Altar",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0055.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "5a17519655807550ae9a90ae9618772d6bb67e856b9920ec090ccddcc3057e2c"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-62.png",
+    "style": "tiny-dungeon",
+    "note": "A dark middle band separates top and plinth",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-63",
+    "title": "Shelves",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0063.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "2c7d1a1fdf12a6cd37cfb82f9c38e18cfc8fe28963d1c33ab97379671cdd1aa4"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-63.png",
+    "style": "tiny-dungeon",
+    "note": "Dark slots divide the boards",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-64",
+    "title": "Gravestone",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0065.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "cb304f8bfba830e8213f357e0ad9b255e63aed2574cf5a2b3c351490d28dabf3"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-64.png",
+    "style": "tiny-dungeon",
+    "note": "A pale top plane stops short of the dark engraving",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-65",
+    "title": "Cask",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0066.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "601f7619c0103424fb76a2fe0ef6f086fbc29a404f2bfba2dd16fa6dc141e9d9"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-65.png",
+    "style": "tiny-dungeon",
+    "note": "Parallel hoops cross a rounded vertical body",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-66",
+    "title": "Table",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0072.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "a977172d74aef292a924c867d7d2744ac1c4720f9a9f7120c0dec4ca1b9e9e00"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-66.png",
+    "style": "tiny-dungeon",
+    "note": "Dark feet project below a warm rectangular top",
+    "tags": [
+      "anatomy",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-67",
+    "title": "Cabinet",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0075.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "5fd90e49d9be0c155f1e6a5cb08099fda486ea6fbb266be20b6b97614b96ddd1"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-67.png",
+    "style": "tiny-dungeon",
+    "note": "Horizontal dark handles mark the drawers",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-68",
+    "title": "Shield",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0082.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "2efb31e30cd6f1527329fe5d7704e41c65a8376d498bf93372f46155600420c9"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-68.png",
+    "style": "tiny-dungeon",
+    "note": "Pale bands wrap a warm oval",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-69",
+    "title": "Mage",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0084.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "b3909f80a29a0f18729f96a90ebe446ecaf26a195da633f2a6c3dd31f660821e"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-69.png",
+    "style": "tiny-dungeon",
+    "note": "Purple clothing frames a small bright face",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-70",
+    "title": "Guard",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0087.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "321ecd683c4e542e09d368709e75821b8b823b7b98b71bebb39d66cead951315"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-70.png",
+    "style": "tiny-dungeon",
+    "note": "A dark visor divides the grey head",
+    "tags": [
+      "anatomy",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-71",
+    "title": "Coffer",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0091.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "19a75fbb7df761b7373dac310d5e7dd2aa5a65529f81d4ffc80940c89d0538ff"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-71.png",
+    "style": "tiny-dungeon",
+    "note": "A single clasp sits on the lid seam",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-72",
+    "title": "Armor",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0096.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "b8a0a9376c1c3398a059a1e3226e8f8d6839c1d73ac53ea37425340d762055fd"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-72.png",
+    "style": "tiny-dungeon",
+    "note": "A narrow dark visor holds the face in shadow",
+    "tags": [
+      "environment",
+      "lighting",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-73",
+    "title": "Elder",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0100.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e139ab1d56c599af1cea5a955b705ead18a92d41e8e635b550729383cad9de3c"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-73.png",
+    "style": "tiny-dungeon",
+    "note": "White hair forms a bright ring around the head",
+    "tags": [
+      "anatomy",
+      "environment",
+      "hair",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-74",
+    "title": "Slime",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0108.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "f15c964db469039861f70bdc75cc5b02ba9351eaa5d7421a85d028131eb12f4d"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-74.png",
+    "style": "tiny-dungeon",
+    "note": "Two dark eye marks break the green dome",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-75",
+    "title": "Flask",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0114.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "486bea807469ea50e471bd9a8e5d60424386b81b0bbef0c84f3cda285d8cf088"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-75.png",
+    "style": "tiny-dungeon",
+    "note": "A thin neck leads into a broad green body",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-76",
+    "title": "Skull",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0121.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "28466ec899a6e0720f40e4f622aee5925d2e5c50b2409856f36ef65c7eedc532"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-76.png",
+    "style": "tiny-dungeon",
+    "note": "The eye cavities take up most of the pale face",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-77",
+    "title": "Lantern",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-dungeon",
+    "archive": "tiny-dungeon.zip",
+    "members": [
+      "Tiles/tile_0126.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-dungeon",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "59dd6e934921a327935f8aa35a24cd949bc04541c0adaed2d0ac46b29fe409c2"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-77.png",
+    "style": "tiny-dungeon",
+    "note": "A small green light sits between dark caps",
+    "tags": [
+      "environment",
+      "lighting",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-dungeon"
+    ]
+  },
+  {
+    "id": "study-78",
+    "title": "Tread",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0001.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "3b88ea6200197e4480877d92ba71a53481039df24837b73cbb5c0561d2298539"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-78.png",
+    "style": "tiny-ski",
+    "note": "Two pale parallel channels give direction on snow",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski",
+      "weather"
+    ]
+  },
+  {
+    "id": "study-79",
+    "title": "Pine",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0006.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "5119aa32c8c55fabb4daa457c11e1b9efee72ba2ae3674fcd134888798905679"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-79.png",
+    "style": "tiny-ski",
+    "note": "Snow bands split a narrow green triangle",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski",
+      "weather"
+    ]
+  },
+  {
+    "id": "study-80",
+    "title": "Sprig",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0007.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "f51d1562702a0e130d9828aab967e0f329dc370dbd51a1ba408b2fb6a07be9e8"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-80.png",
+    "style": "tiny-ski",
+    "note": "Orange tips fork from one dark root",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-81",
+    "title": "Red pennant",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0008.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e2e02d020a63b78626d19dc6b859301b7e19bcb28f654dd13f2dc185ea1a8aca"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-81.png",
+    "style": "tiny-ski",
+    "note": "A tiny red triangle is visible above the pole",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-82",
+    "title": "Blue pennant",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0009.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "206bc0855b77dcf54042af29434ea9e668eb73f61b14955bb8b8d085a0005818"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-82.png",
+    "style": "tiny-ski",
+    "note": "One strong blue wedge reads against snow",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski",
+      "weather"
+    ]
+  },
+  {
+    "id": "study-83",
+    "title": "Red gate",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0010.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e2734ca37b586c14b0b137121a3cc85f8204589ec640779faed1405c0ca597bd"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-83.png",
+    "style": "tiny-ski",
+    "note": "Dark openings interrupt a bright web between poles",
+    "tags": [
+      "architecture",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-84",
+    "title": "Blue gate",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0011.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "dc66580685864123c563324b5c5ec3f631fed50e793b4098a930ae39574858d9"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-84.png",
+    "style": "tiny-ski",
+    "note": "Tall light posts frame the cyan net",
+    "tags": [
+      "architecture",
+      "environment",
+      "lighting",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-85",
+    "title": "Winter tree",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0018.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e0a8444203b1af26d024f78fbbcbbf3575ad85509df5917d08cd9a19f7c438d1"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-85.png",
+    "style": "tiny-ski",
+    "note": "Two patches of green sit above a short trunk",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "still",
+      "tiny-ski",
+      "weather"
+    ]
+  },
+  {
+    "id": "study-86",
+    "title": "Bare tree",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0019.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "d3c7346d4b13a3ff9ebfe4befbfad8b81331623d6980c9e1adb690fc95a4c5b9"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-86.png",
+    "style": "tiny-ski",
+    "note": "Orange branches turn upward from the trunk",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "plants",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-87",
+    "title": "Course marker",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0020.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "6a616274a406aaf691696a3f45708515be99941467099227e90fffe6894daff8"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-87.png",
+    "style": "tiny-ski",
+    "note": "The flag face has a dark notch beside the pole",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-88",
+    "title": "Small pine",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0029.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "f7268ef2e00cff49bdf9153525376be122e62bee0b3ad72f789c5db423c6075d"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-88.png",
+    "style": "tiny-ski",
+    "note": "Pale flecks break the outer green edge",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-89",
+    "title": "Stump",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0030.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "13a71eb066dec939d69ea23acdcc40c23d4fd0bd84b5985c7d2139128776f736"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-89.png",
+    "style": "tiny-ski",
+    "note": "A small cream plane caps the split dark wood",
+    "tags": [
+      "environment",
+      "material",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-90",
+    "title": "Direction sign",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0035.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "bbfb3f0fe04a7a95272e18e06968464b1f8a5b8ecc91f65507f0e5cd5122d5b4"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-90.png",
+    "style": "tiny-ski",
+    "note": "Pale arrow steps sit inside a red field",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-91",
+    "title": "Lift post",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0042.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "61f8f01a177f56b4bc02b94b1bc9f71d282d0f767219622f1a04f8ce98aa6b7e"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-91.png",
+    "style": "tiny-ski",
+    "note": "A narrow footing separates the support from the snow",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski",
+      "weather"
+    ]
+  },
+  {
+    "id": "study-92",
+    "title": "Boulder",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0047.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e7baf1dcc71c3e3c95e68e280dd0c635afed834d1fa06fa3d2614227d8a76ecb"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-92.png",
+    "style": "tiny-ski",
+    "note": "A light brown top sits on a darker stepped foot",
+    "tags": [
+      "anatomy",
+      "environment",
+      "lighting",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-93",
+    "title": "Cabin",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0055.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e744715e65e8e03ec066c4e47f5dc794b346e2ed0abe20d32d7abf379b9f0fea"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-93.png",
+    "style": "tiny-ski",
+    "note": "The wide window is split by a thin divider",
+    "tags": [
+      "architecture",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-94",
+    "title": "Sled",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0057.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "9b7c765cfa7a134c25c7bb92dd351fb4da718ad3c90564f89adb014abab7b6c5"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-94.png",
+    "style": "tiny-ski",
+    "note": "Warm wood stands out against a pale runner",
+    "tags": [
+      "environment",
+      "material",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-95",
+    "title": "Skis",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0059.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "05f645b7119c66b69921e1c0c9a1657eefc149e1ec3e42475302ea212c16bfdc"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-95.png",
+    "style": "tiny-ski",
+    "note": "Long paired shafts bend near their tips",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-96",
+    "title": "Board",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0066.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e30413e820ac6a90f110c3b51a1bd7fdca5b77488b65d2497a9abce85548d8bb"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-96.png",
+    "style": "tiny-ski",
+    "note": "The orange body is broken by small pale bindings",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-97",
+    "title": "Snowman",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0069.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "3919979c3871be20b28b7326d404373a7e73d29facd42d43e634d20cc816b342"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-97.png",
+    "style": "tiny-ski",
+    "note": "A tiny dark hat separates head from background",
+    "tags": [
+      "anatomy",
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-98",
+    "title": "Skier",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0070.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e082fda91e63cc13e083aad1552f331f434d21a0c2b26bbcf75d96b9a89a3b2b"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-98.png",
+    "style": "tiny-ski",
+    "note": "The green jacket frames a dark centre",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-99",
+    "title": "Raised arms",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0071.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "56f7477321780344a4fc7898a21ba10c37f26921e2f5c369feaa98e81e5f9d8d"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-99.png",
+    "style": "tiny-ski",
+    "note": "Bright hands extend beyond the green silhouette",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-100",
+    "title": "Suit",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0078.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "9b885195981d769e837568fa60217a0d4a2b7ac7e6c238fa5bfcf9a62a63bf87"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-100.png",
+    "style": "tiny-ski",
+    "note": "A small warm centre breaks the cool grey mass",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-101",
+    "title": "Rock",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0081.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "baf35db71bad557add8b68c31cb43ae966f87576b14491bb6f671aade8f49a15"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-101.png",
+    "style": "tiny-ski",
+    "note": "A pale plane interrupts the broad dark base",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-102",
+    "title": "Racer",
+    "author": "Kenney",
+    "source_page": "https://kenney.nl/assets/tiny-ski",
+    "archive": "tiny-ski.zip",
+    "members": [
+      "Tiles/tile_0083.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://kenney.nl/assets/tiny-ski",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "c745eab404fb11d484167a5785478ba65b6bfca7cace4598e55d6f5113a6e4df"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "environment",
+    "action": "still",
+    "view": "overhead",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-102.png",
+    "style": "tiny-ski",
+    "note": "Orange goggles sit between pink and dark blue",
+    "tags": [
+      "environment",
+      "micro",
+      "overhead",
+      "still",
+      "tiny-ski"
+    ]
+  },
+  {
+    "id": "study-103",
+    "title": "Blade",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        16,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-103.png",
+    "style": "rpg",
+    "note": "A pale bevel runs down one diagonal",
+    "tags": [
+      "front",
+      "inventory",
+      "material",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-104",
+    "title": "Broad blade",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        32,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-104.png",
+    "style": "rpg",
+    "note": "The pale centre widens near the guard",
+    "tags": [
+      "front",
+      "inventory",
+      "material",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-105",
+    "title": "Water",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        48,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-105.png",
+    "style": "rpg",
+    "note": "A white streak turns over blue liquid",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-106",
+    "title": "Elixir",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        64,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-106.png",
+    "style": "rpg",
+    "note": "A pink highlight breaks the red fill",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-107",
+    "title": "Tonic",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        80,
+        0,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-107.png",
+    "style": "rpg",
+    "note": "A warm stopper caps the green bottle",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-108",
+    "title": "Linen",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        0,
+        16,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-108.png",
+    "style": "rpg",
+    "note": "A pale overlap cuts the brown outline",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-109",
+    "title": "Red robe",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        48,
+        16,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-109.png",
+    "style": "rpg",
+    "note": "A hanging bright fold divides two pink panels",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-110",
+    "title": "Circlet",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        96,
+        16,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-110.png",
+    "style": "rpg",
+    "note": "A large open centre keeps the rim light",
+    "tags": [
+      "front",
+      "inventory",
+      "lighting",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-111",
+    "title": "Violet wings",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        16,
+        32,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-111.png",
+    "style": "rpg",
+    "note": "A short body joins four bright lobes",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-112",
+    "title": "Gold wings",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        80,
+        32,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-112.png",
+    "style": "rpg",
+    "note": "Dark bronze at the joint anchors yellow tips",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-113",
+    "title": "Blue tunic",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        96,
+        32,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-113.png",
+    "style": "rpg",
+    "note": "A central light stripe separates the sleeves",
+    "tags": [
+      "front",
+      "inventory",
+      "lighting",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-114",
+    "title": "Grey book",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        16,
+        48,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-114.png",
+    "style": "rpg",
+    "note": "A gold edge separates cover from pages",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-115",
+    "title": "Red book",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        64,
+        48,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-115.png",
+    "style": "rpg",
+    "note": "A dark hinge makes the tilted cover stand out",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-116",
+    "title": "Scroll",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        80,
+        48,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-116.png",
+    "style": "rpg",
+    "note": "A diagonal shadow describes the rolled edge",
+    "tags": [
+      "front",
+      "inventory",
+      "lighting",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-117",
+    "title": "Key",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        16,
+        64,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-117.png",
+    "style": "rpg",
+    "note": "A wide circular bow contrasts with a narrow shaft",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-118",
+    "title": "Tome",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        32,
+        64,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-118.png",
+    "style": "rpg",
+    "note": "A pale corner catches light on a red cover",
+    "tags": [
+      "front",
+      "inventory",
+      "lighting",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-119",
+    "title": "Vial",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        48,
+        64,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-119.png",
+    "style": "rpg",
+    "note": "A long thin neck contrasts with a broad foot",
+    "tags": [
+      "anatomy",
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-120",
+    "title": "Orb",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        64,
+        64,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-120.png",
+    "style": "rpg",
+    "note": "A white arc sits above a dark lower rim",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-121",
+    "title": "Goblet",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        80,
+        64,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-121.png",
+    "style": "rpg",
+    "note": "A flared lip balances the narrow stem",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-122",
+    "title": "Amulet",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        96,
+        64,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-122.png",
+    "style": "rpg",
+    "note": "A purple edge wraps the warm centre",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-123",
+    "title": "Pail",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        48,
+        80,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-123.png",
+    "style": "rpg",
+    "note": "A pale curved handle rises above the dark band",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-124",
+    "title": "Watch",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        80,
+        80,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-124.png",
+    "style": "rpg",
+    "note": "A small knob interrupts a round gold contour",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-125",
+    "title": "Chest",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        80,
+        96,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-125.png",
+    "style": "rpg",
+    "note": "A corner edge separates two brown planes",
+    "tags": [
+      "front",
+      "inventory",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-126",
+    "title": "Blue gem",
+    "author": "Jetrel",
+    "source_page": "https://opengameart.org/content/16x16-rpg-items",
+    "archive": "items.png",
+    "members": [
+      "https://opengameart.org/sites/default/files/items.png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://opengameart.org/content/16x16-rpg-items",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "46281291a03802fd6517194813f47227f0e138a855709a243e910f2d9ac9bf33"
+    ],
+    "rects": [
+      [
+        32,
+        112,
+        16,
+        16
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "inventory",
+    "action": "still",
+    "view": "front",
+    "scale": 16,
+    "palette": "limited",
+    "path": "study-126.png",
+    "style": "rpg",
+    "note": "A bright upper facet separates two dark triangles",
+    "tags": [
+      "front",
+      "inventory",
+      "material",
+      "micro",
+      "rpg",
+      "still"
+    ]
+  },
+  {
+    "id": "study-127",
+    "title": "Mask Dude Double Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Mask Dude/Double Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "d8a4ea93f017afb50dd2cc620b00937d7151b0b8cf88aaadc5a6c9ceb72d35d4"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "double jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-127.png",
+    "style": "character",
+    "note": "The outline rotates through a horizontal pose before returning upright. Turquoise feathers identify the head edge.",
+    "tags": [
+      "anatomy",
+      "character",
+      "double jump",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-128",
+    "title": "Mask Dude Fall",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Mask Dude/Fall (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "b4829a85e20ba9447596cca214002e9340c6da6854bc2d83f6fddbacd8394a6d"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "character",
+    "action": "fall",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-128.png",
+    "style": "character",
+    "note": "Compare the lowered feet with the tucked jump silhouette. Turquoise feathers identify the head edge.",
+    "tags": [
+      "anatomy",
+      "character",
+      "fall",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-129",
+    "title": "Mask Dude Hit",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Mask Dude/Hit (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "dbca9bdf4319407cc583cb60d4bee18c6749aeb4774918b8c4d0cb78366044c0"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "hit",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-129.png",
+    "style": "character",
+    "note": "Two bright silhouettes hold the outside shape before the palette returns. Turquoise feathers identify the head edge.",
+    "tags": [
+      "anatomy",
+      "character",
+      "effect",
+      "hit",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-130",
+    "title": "Mask Dude Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Mask Dude/Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "ddce2a578aa83e955114283fffae90562e9949178d9ff0e64c4a759fc51ee802"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "character",
+    "action": "jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-130.png",
+    "style": "character",
+    "note": "Compare the short foot marks under the lifted body. Turquoise feathers identify the head edge.",
+    "tags": [
+      "anatomy",
+      "character",
+      "jump",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-131",
+    "title": "Mask Dude Run",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Mask Dude/Run (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "c17add49705fa9a8b175d8270d0f2a8b1405393b34af890c371ebcd50a4ed8a8"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ],
+      [
+        224,
+        0,
+        32,
+        32
+      ],
+      [
+        256,
+        0,
+        32,
+        32
+      ],
+      [
+        288,
+        0,
+        32,
+        32
+      ],
+      [
+        320,
+        0,
+        32,
+        32
+      ],
+      [
+        352,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "run",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-131.png",
+    "style": "character",
+    "note": "Alternating extensions beneath the body carry the stride. Turquoise feathers identify the head edge.",
+    "tags": [
+      "anatomy",
+      "character",
+      "run",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-132",
+    "title": "Mask Dude Wall Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Mask Dude/Wall Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "63aac973a1b37264ec40d5cd885c64a875abbb88cda1776884d0d8045ed50245"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "wall jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-132.png",
+    "style": "character",
+    "note": "A compact leading side leaves space behind the figure. Turquoise feathers identify the head edge.",
+    "tags": [
+      "anatomy",
+      "architecture",
+      "character",
+      "plants",
+      "side",
+      "sprite",
+      "wall jump"
+    ]
+  },
+  {
+    "id": "study-133",
+    "title": "Ninja Frog Double Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Ninja Frog/Double Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "6b7401b52565962aed9dce0338d6ca96c1bdd12001c86c557d2153ae9c63f2c5"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "double jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-133.png",
+    "style": "character",
+    "note": "The outline rotates through a horizontal pose before returning upright. Track the red headband against the green mass.",
+    "tags": [
+      "character",
+      "double jump",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-134",
+    "title": "Ninja Frog Fall",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Ninja Frog/Fall (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "713d4428d2f5f02d39c1cec5ab153c8780f40db033aae9765644713724bcdf15"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "character",
+    "action": "fall",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-134.png",
+    "style": "character",
+    "note": "Compare the lowered feet with the tucked jump silhouette. Track the red headband against the green mass.",
+    "tags": [
+      "anatomy",
+      "character",
+      "fall",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-135",
+    "title": "Ninja Frog Hit",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Ninja Frog/Hit (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "8ce646bd3ee99ad39b60e21602e50571c846ad3052638f5d43dc21c6dc1caa36"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "hit",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-135.png",
+    "style": "character",
+    "note": "Two bright silhouettes hold the outside shape before the palette returns. Track the red headband against the green mass.",
+    "tags": [
+      "character",
+      "effect",
+      "hit",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-136",
+    "title": "Ninja Frog Idle",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Ninja Frog/Idle (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "282defd7762fd4a775b60a262d1fccb49037a85fd3b5babc832a632e26619f95"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ],
+      [
+        224,
+        0,
+        32,
+        32
+      ],
+      [
+        256,
+        0,
+        32,
+        32
+      ],
+      [
+        288,
+        0,
+        32,
+        32
+      ],
+      [
+        320,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "idle",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-136.png",
+    "style": "character",
+    "note": "Small changes at the top preserve the planted base. Track the red headband against the green mass.",
+    "tags": [
+      "character",
+      "idle",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-137",
+    "title": "Ninja Frog Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Ninja Frog/Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "9e3abe890e4e2248d614a7a834a2ed249566ca2d4e45031f6e6c0831513233d2"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "character",
+    "action": "jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-137.png",
+    "style": "character",
+    "note": "Compare the short foot marks under the lifted body. Track the red headband against the green mass.",
+    "tags": [
+      "anatomy",
+      "character",
+      "jump",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-138",
+    "title": "Ninja Frog Wall Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Ninja Frog/Wall Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "e64690cebb7e17b9d604532cbf92ce892902e9a4a69d85af6957e20f2aac7ebd"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "wall jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-138.png",
+    "style": "character",
+    "note": "A compact leading side leaves space behind the figure. Track the red headband against the green mass.",
+    "tags": [
+      "architecture",
+      "character",
+      "plants",
+      "side",
+      "sprite",
+      "wall jump"
+    ]
+  },
+  {
+    "id": "study-139",
+    "title": "Pink Man Double Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Pink Man/Double Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "c8b2ab53ac0dacef559adb64180c6608f07c9566de56ce69ee060c3f6a791451"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "double jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-139.png",
+    "style": "character",
+    "note": "The outline rotates through a horizontal pose before returning upright. The square white hood frames a much smaller pink centre.",
+    "tags": [
+      "character",
+      "double jump",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-140",
+    "title": "Pink Man Hit",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Pink Man/Hit (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "2f110d0a945fa65b4a9fac3554e05db55559b4442a6296f7e64f207eacfd4db4"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "hit",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-140.png",
+    "style": "character",
+    "note": "Two bright silhouettes hold the outside shape before the palette returns. The square white hood frames a much smaller pink centre.",
+    "tags": [
+      "character",
+      "effect",
+      "hit",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-141",
+    "title": "Pink Man Idle",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Pink Man/Idle (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "7ef14870dbcbdd0e0be9acb5cd30a37e0170cd00f6762118a4967d399f17a5e9"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ],
+      [
+        224,
+        0,
+        32,
+        32
+      ],
+      [
+        256,
+        0,
+        32,
+        32
+      ],
+      [
+        288,
+        0,
+        32,
+        32
+      ],
+      [
+        320,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "idle",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-141.png",
+    "style": "character",
+    "note": "Small changes at the top preserve the planted base. The square white hood frames a much smaller pink centre.",
+    "tags": [
+      "character",
+      "idle",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-142",
+    "title": "Pink Man Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Pink Man/Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "ef781c4823de31d000a8ec80ba07860ea88e17716741c4aff106fc77e7f7d18f"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "character",
+    "action": "jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-142.png",
+    "style": "character",
+    "note": "Compare the short foot marks under the lifted body. The square white hood frames a much smaller pink centre.",
+    "tags": [
+      "anatomy",
+      "character",
+      "jump",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-143",
+    "title": "Pink Man Run",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Pink Man/Run (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "f7634c98bcac351f63052f4e4279ed3ae3aa6cea011c14a57d3a96483fbfcb5c"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ],
+      [
+        224,
+        0,
+        32,
+        32
+      ],
+      [
+        256,
+        0,
+        32,
+        32
+      ],
+      [
+        288,
+        0,
+        32,
+        32
+      ],
+      [
+        320,
+        0,
+        32,
+        32
+      ],
+      [
+        352,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "run",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-143.png",
+    "style": "character",
+    "note": "Alternating extensions beneath the body carry the stride. The square white hood frames a much smaller pink centre.",
+    "tags": [
+      "character",
+      "run",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-144",
+    "title": "Pink Man Wall Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Pink Man/Wall Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "65ebb0c151d28d1cbeae8294195b802469da117a6c815baf0bc14a597d73031a"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "wall jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-144.png",
+    "style": "character",
+    "note": "A compact leading side leaves space behind the figure. The square white hood frames a much smaller pink centre.",
+    "tags": [
+      "architecture",
+      "character",
+      "plants",
+      "side",
+      "sprite",
+      "wall jump"
+    ]
+  },
+  {
+    "id": "study-145",
+    "title": "Virtual Guy Double Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Virtual Guy/Double Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "2dac01890eeab55a6a3cbce8ad494f38ca7b40b7dbc21297dd22b5f1e7a63c38"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "double jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-145.png",
+    "style": "character",
+    "note": "The outline rotates through a horizontal pose before returning upright. The warm horizontal visor cuts through the blue helmet.",
+    "tags": [
+      "character",
+      "double jump",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-146",
+    "title": "Virtual Guy Hit",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Virtual Guy/Hit (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "1055d671a71efad1e4950403a5a9a5b236c2b1f0628913e921244742cd2fca69"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "hit",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-146.png",
+    "style": "character",
+    "note": "Two bright silhouettes hold the outside shape before the palette returns. The warm horizontal visor cuts through the blue helmet.",
+    "tags": [
+      "character",
+      "effect",
+      "hit",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-147",
+    "title": "Virtual Guy Idle",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Virtual Guy/Idle (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "8b478bc9dbb76859f5549f8a342d4a9660f529396ea71fba649f50769f83b179"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ],
+      [
+        224,
+        0,
+        32,
+        32
+      ],
+      [
+        256,
+        0,
+        32,
+        32
+      ],
+      [
+        288,
+        0,
+        32,
+        32
+      ],
+      [
+        320,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "idle",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-147.png",
+    "style": "character",
+    "note": "Small changes at the top preserve the planted base. The warm horizontal visor cuts through the blue helmet.",
+    "tags": [
+      "character",
+      "idle",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-148",
+    "title": "Virtual Guy Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Virtual Guy/Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "45d09d66f6593bc845463458759ee88e5a6b0e5d015e41232db838c8e51f744c"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0
+    ],
+    "durations_ms": null,
+    "duration_source": null,
+    "subject": "character",
+    "action": "jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-148.png",
+    "style": "character",
+    "note": "Compare the short foot marks under the lifted body. The warm horizontal visor cuts through the blue helmet.",
+    "tags": [
+      "anatomy",
+      "character",
+      "jump",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-149",
+    "title": "Virtual Guy Run",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Virtual Guy/Run (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "7664599efcdb57b9b29727941e23a5033318753bae60df251f33ad5f2813df9b"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ],
+      [
+        160,
+        0,
+        32,
+        32
+      ],
+      [
+        192,
+        0,
+        32,
+        32
+      ],
+      [
+        224,
+        0,
+        32,
+        32
+      ],
+      [
+        256,
+        0,
+        32,
+        32
+      ],
+      [
+        288,
+        0,
+        32,
+        32
+      ],
+      [
+        320,
+        0,
+        32,
+        32
+      ],
+      [
+        352,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "run",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-149.png",
+    "style": "character",
+    "note": "Alternating extensions beneath the body carry the stride. The warm horizontal visor cuts through the blue helmet.",
+    "tags": [
+      "character",
+      "run",
+      "side",
+      "sprite"
+    ]
+  },
+  {
+    "id": "study-150",
+    "title": "Virtual Guy Wall Jump",
+    "author": "Pixel Frog",
+    "source_page": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "archive": "pixel-adventure-1.zip",
+    "members": [
+      "Free/Main Characters/Virtual Guy/Wall Jump (32x32).png"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "retrieved": "2026-12-11",
+    "member_sha256": [
+      "831dbd5ac67607fcc4ec0ed214e37c7110cacfb67aa08f843bebc6fc94158eec"
+    ],
+    "rects": [
+      [
+        0,
+        0,
+        32,
+        32
+      ],
+      [
+        32,
+        0,
+        32,
+        32
+      ],
+      [
+        64,
+        0,
+        32,
+        32
+      ],
+      [
+        96,
+        0,
+        32,
+        32
+      ],
+      [
+        128,
+        0,
+        32,
+        32
+      ]
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "durations_ms": [
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "duration_source": "Publisher specifies 50ms per frame.",
+    "subject": "character",
+    "action": "wall jump",
+    "view": "side",
+    "scale": 32,
+    "palette": "limited",
+    "path": "study-150.png",
+    "style": "character",
+    "note": "A compact leading side leaves space behind the figure. The warm horizontal visor cuts through the blue helmet.",
+    "tags": [
+      "architecture",
+      "character",
+      "plants",
+      "side",
+      "sprite",
+      "wall jump"
+    ]
   }
 ]

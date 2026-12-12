@@ -1,0 +1,90 @@
+{"id": "117-01-candidate", "seed": 117, "task": 1, "variant": "candidate", "brief": "192px realistic three quarter portrait with side light and a recognizable asymmetric clasp"}
+{"id": "117-01-baseline", "seed": 117, "task": 1, "variant": "baseline", "brief": "192px realistic three quarter portrait with side light and a recognizable asymmetric clasp"}
+{"id": "117-02-candidate", "seed": 117, "task": 2, "variant": "candidate", "brief": "Animate speech with a blink and an eyebrow reaction over 2 seconds"}
+{"id": "117-02-baseline", "seed": 117, "task": 2, "variant": "baseline", "brief": "Animate speech with a blink and an eyebrow reaction over 2 seconds"}
+{"id": "117-03-candidate", "seed": 117, "task": 3, "variant": "candidate", "brief": "Long hair in a gust, calm start and end, roots attached"}
+{"id": "117-03-baseline", "seed": 117, "task": 3, "variant": "baseline", "brief": "Long hair in a gust, calm start and end, roots attached"}
+{"id": "117-04-candidate", "seed": 117, "task": 4, "variant": "candidate", "brief": "Bearded character turning from front to profile, beard follows jaw"}
+{"id": "117-04-baseline", "seed": 117, "task": 4, "variant": "baseline", "brief": "Bearded character turning from front to profile, beard follows jaw"}
+{"id": "117-05-baseline", "seed": 117, "task": 5, "variant": "baseline", "brief": "Full body natural walk into run over scrolling ground with planted soles"}
+{"id": "117-05-candidate", "seed": 117, "task": 5, "variant": "candidate", "brief": "Full body natural walk into run over scrolling ground with planted soles"}
+{"id": "117-06-candidate", "seed": 117, "task": 6, "variant": "candidate", "brief": "Gather, jump, compress and recover without a sliding foot"}
+{"id": "117-06-baseline", "seed": 117, "task": 6, "variant": "baseline", "brief": "Gather, jump, compress and recover without a sliding foot"}
+{"id": "117-07-baseline", "seed": 117, "task": 7, "variant": "baseline", "brief": "Two people exchange one flower, fingers overlap at the shared grip"}
+{"id": "117-07-candidate", "seed": 117, "task": 7, "variant": "candidate", "brief": "Two people exchange one flower, fingers overlap at the shared grip"}
+{"id": "117-08-candidate", "seed": 117, "task": 8, "variant": "candidate", "brief": "A flickering candle lights a face, sleeve and wall"}
+{"id": "117-08-baseline", "seed": 117, "task": 8, "variant": "baseline", "brief": "A flickering candle lights a face, sleeve and wall"}
+{"id": "117-09-baseline", "seed": 117, "task": 9, "variant": "baseline", "brief": "Rainy neon street with puddles, moving reflections and depth"}
+{"id": "117-09-candidate", "seed": 117, "task": 9, "variant": "candidate", "brief": "Rainy neon street with puddles, moving reflections and depth"}
+{"id": "117-10-baseline", "seed": 117, "task": 10, "variant": "baseline", "brief": "Forest with wind moving through foliage, grass and falling leaves"}
+{"id": "117-10-candidate", "seed": 117, "task": 10, "variant": "candidate", "brief": "Forest with wind moving through foliage, grass and falling leaves"}
+{"id": "117-11-baseline", "seed": 117, "task": 11, "variant": "baseline", "brief": "Fireworks with ascending sparks, burst, smoke, fading light"}
+{"id": "117-11-candidate", "seed": 117, "task": 11, "variant": "candidate", "brief": "Fireworks with ascending sparks, burst, smoke, fading light"}
+{"id": "117-12-candidate", "seed": 117, "task": 12, "variant": "candidate", "brief": "Cinematic upward pan following a glance from an actor to a moon"}
+{"id": "117-12-baseline", "seed": 117, "task": 12, "variant": "baseline", "brief": "Cinematic upward pan following a glance from an actor to a moon"}
+{"id": "117-13-candidate", "seed": 117, "task": 13, "variant": "candidate", "brief": "Ten distinct characters in one scene with independent reactions"}
+{"id": "117-13-baseline", "seed": 117, "task": 13, "variant": "baseline", "brief": "Ten distinct characters in one scene with independent reactions"}
+{"id": "117-14-baseline", "seed": 117, "task": 14, "variant": "baseline", "brief": "500 individually placed plants and rocks with varied silhouettes"}
+{"id": "117-14-candidate", "seed": 117, "task": 14, "variant": "candidate", "brief": "500 individually placed plants and rocks with varied silhouettes"}
+{"id": "117-15-baseline", "seed": 117, "task": 15, "variant": "baseline", "brief": "30 seconds of linked shots following one travelling musician through dawn and dusk"}
+{"id": "117-15-candidate", "seed": 117, "task": 15, "variant": "candidate", "brief": "30 seconds of linked shots following one travelling musician through dawn and dusk"}
+{"id": "271-01-baseline", "seed": 271, "task": 1, "variant": "baseline", "brief": "192px realistic three quarter portrait with side light and a recognizable asymmetric clasp"}
+{"id": "271-01-candidate", "seed": 271, "task": 1, "variant": "candidate", "brief": "192px realistic three quarter portrait with side light and a recognizable asymmetric clasp"}
+{"id": "271-02-baseline", "seed": 271, "task": 2, "variant": "baseline", "brief": "Animate speech with a blink and an eyebrow reaction over 2 seconds"}
+{"id": "271-02-candidate", "seed": 271, "task": 2, "variant": "candidate", "brief": "Animate speech with a blink and an eyebrow reaction over 2 seconds"}
+{"id": "271-03-baseline", "seed": 271, "task": 3, "variant": "baseline", "brief": "Long hair in a gust, calm start and end, roots attached"}
+{"id": "271-03-candidate", "seed": 271, "task": 3, "variant": "candidate", "brief": "Long hair in a gust, calm start and end, roots attached"}
+{"id": "271-04-candidate", "seed": 271, "task": 4, "variant": "candidate", "brief": "Bearded character turning from front to profile, beard follows jaw"}
+{"id": "271-04-baseline", "seed": 271, "task": 4, "variant": "baseline", "brief": "Bearded character turning from front to profile, beard follows jaw"}
+{"id": "271-05-baseline", "seed": 271, "task": 5, "variant": "baseline", "brief": "Full body natural walk into run over scrolling ground with planted soles"}
+{"id": "271-05-candidate", "seed": 271, "task": 5, "variant": "candidate", "brief": "Full body natural walk into run over scrolling ground with planted soles"}
+{"id": "271-06-baseline", "seed": 271, "task": 6, "variant": "baseline", "brief": "Gather, jump, compress and recover without a sliding foot"}
+{"id": "271-06-candidate", "seed": 271, "task": 6, "variant": "candidate", "brief": "Gather, jump, compress and recover without a sliding foot"}
+{"id": "271-07-candidate", "seed": 271, "task": 7, "variant": "candidate", "brief": "Two people exchange one flower, fingers overlap at the shared grip"}
+{"id": "271-07-baseline", "seed": 271, "task": 7, "variant": "baseline", "brief": "Two people exchange one flower, fingers overlap at the shared grip"}
+{"id": "271-08-candidate", "seed": 271, "task": 8, "variant": "candidate", "brief": "A flickering candle lights a face, sleeve and wall"}
+{"id": "271-08-baseline", "seed": 271, "task": 8, "variant": "baseline", "brief": "A flickering candle lights a face, sleeve and wall"}
+{"id": "271-09-baseline", "seed": 271, "task": 9, "variant": "baseline", "brief": "Rainy neon street with puddles, moving reflections and depth"}
+{"id": "271-09-candidate", "seed": 271, "task": 9, "variant": "candidate", "brief": "Rainy neon street with puddles, moving reflections and depth"}
+{"id": "271-10-candidate", "seed": 271, "task": 10, "variant": "candidate", "brief": "Forest with wind moving through foliage, grass and falling leaves"}
+{"id": "271-10-baseline", "seed": 271, "task": 10, "variant": "baseline", "brief": "Forest with wind moving through foliage, grass and falling leaves"}
+{"id": "271-11-baseline", "seed": 271, "task": 11, "variant": "baseline", "brief": "Fireworks with ascending sparks, burst, smoke, fading light"}
+{"id": "271-11-candidate", "seed": 271, "task": 11, "variant": "candidate", "brief": "Fireworks with ascending sparks, burst, smoke, fading light"}
+{"id": "271-12-candidate", "seed": 271, "task": 12, "variant": "candidate", "brief": "Cinematic upward pan following a glance from an actor to a moon"}
+{"id": "271-12-baseline", "seed": 271, "task": 12, "variant": "baseline", "brief": "Cinematic upward pan following a glance from an actor to a moon"}
+{"id": "271-13-baseline", "seed": 271, "task": 13, "variant": "baseline", "brief": "Ten distinct characters in one scene with independent reactions"}
+{"id": "271-13-candidate", "seed": 271, "task": 13, "variant": "candidate", "brief": "Ten distinct characters in one scene with independent reactions"}
+{"id": "271-14-baseline", "seed": 271, "task": 14, "variant": "baseline", "brief": "500 individually placed plants and rocks with varied silhouettes"}
+{"id": "271-14-candidate", "seed": 271, "task": 14, "variant": "candidate", "brief": "500 individually placed plants and rocks with varied silhouettes"}
+{"id": "271-15-candidate", "seed": 271, "task": 15, "variant": "candidate", "brief": "30 seconds of linked shots following one travelling musician through dawn and dusk"}
+{"id": "271-15-baseline", "seed": 271, "task": 15, "variant": "baseline", "brief": "30 seconds of linked shots following one travelling musician through dawn and dusk"}
+{"id": "503-01-candidate", "seed": 503, "task": 1, "variant": "candidate", "brief": "192px realistic three quarter portrait with side light and a recognizable asymmetric clasp"}
+{"id": "503-01-baseline", "seed": 503, "task": 1, "variant": "baseline", "brief": "192px realistic three quarter portrait with side light and a recognizable asymmetric clasp"}
+{"id": "503-02-candidate", "seed": 503, "task": 2, "variant": "candidate", "brief": "Animate speech with a blink and an eyebrow reaction over 2 seconds"}
+{"id": "503-02-baseline", "seed": 503, "task": 2, "variant": "baseline", "brief": "Animate speech with a blink and an eyebrow reaction over 2 seconds"}
+{"id": "503-03-baseline", "seed": 503, "task": 3, "variant": "baseline", "brief": "Long hair in a gust, calm start and end, roots attached"}
+{"id": "503-03-candidate", "seed": 503, "task": 3, "variant": "candidate", "brief": "Long hair in a gust, calm start and end, roots attached"}
+{"id": "503-04-candidate", "seed": 503, "task": 4, "variant": "candidate", "brief": "Bearded character turning from front to profile, beard follows jaw"}
+{"id": "503-04-baseline", "seed": 503, "task": 4, "variant": "baseline", "brief": "Bearded character turning from front to profile, beard follows jaw"}
+{"id": "503-05-baseline", "seed": 503, "task": 5, "variant": "baseline", "brief": "Full body natural walk into run over scrolling ground with planted soles"}
+{"id": "503-05-candidate", "seed": 503, "task": 5, "variant": "candidate", "brief": "Full body natural walk into run over scrolling ground with planted soles"}
+{"id": "503-06-baseline", "seed": 503, "task": 6, "variant": "baseline", "brief": "Gather, jump, compress and recover without a sliding foot"}
+{"id": "503-06-candidate", "seed": 503, "task": 6, "variant": "candidate", "brief": "Gather, jump, compress and recover without a sliding foot"}
+{"id": "503-07-candidate", "seed": 503, "task": 7, "variant": "candidate", "brief": "Two people exchange one flower, fingers overlap at the shared grip"}
+{"id": "503-07-baseline", "seed": 503, "task": 7, "variant": "baseline", "brief": "Two people exchange one flower, fingers overlap at the shared grip"}
+{"id": "503-08-candidate", "seed": 503, "task": 8, "variant": "candidate", "brief": "A flickering candle lights a face, sleeve and wall"}
+{"id": "503-08-baseline", "seed": 503, "task": 8, "variant": "baseline", "brief": "A flickering candle lights a face, sleeve and wall"}
+{"id": "503-09-candidate", "seed": 503, "task": 9, "variant": "candidate", "brief": "Rainy neon street with puddles, moving reflections and depth"}
+{"id": "503-09-baseline", "seed": 503, "task": 9, "variant": "baseline", "brief": "Rainy neon street with puddles, moving reflections and depth"}
+{"id": "503-10-baseline", "seed": 503, "task": 10, "variant": "baseline", "brief": "Forest with wind moving through foliage, grass and falling leaves"}
+{"id": "503-10-candidate", "seed": 503, "task": 10, "variant": "candidate", "brief": "Forest with wind moving through foliage, grass and falling leaves"}
+{"id": "503-11-candidate", "seed": 503, "task": 11, "variant": "candidate", "brief": "Fireworks with ascending sparks, burst, smoke, fading light"}
+{"id": "503-11-baseline", "seed": 503, "task": 11, "variant": "baseline", "brief": "Fireworks with ascending sparks, burst, smoke, fading light"}
+{"id": "503-12-candidate", "seed": 503, "task": 12, "variant": "candidate", "brief": "Cinematic upward pan following a glance from an actor to a moon"}
+{"id": "503-12-baseline", "seed": 503, "task": 12, "variant": "baseline", "brief": "Cinematic upward pan following a glance from an actor to a moon"}
+{"id": "503-13-candidate", "seed": 503, "task": 13, "variant": "candidate", "brief": "Ten distinct characters in one scene with independent reactions"}
+{"id": "503-13-baseline", "seed": 503, "task": 13, "variant": "baseline", "brief": "Ten distinct characters in one scene with independent reactions"}
+{"id": "503-14-baseline", "seed": 503, "task": 14, "variant": "baseline", "brief": "500 individually placed plants and rocks with varied silhouettes"}
+{"id": "503-14-candidate", "seed": 503, "task": 14, "variant": "candidate", "brief": "500 individually placed plants and rocks with varied silhouettes"}
+{"id": "503-15-baseline", "seed": 503, "task": 15, "variant": "baseline", "brief": "30 seconds of linked shots following one travelling musician through dawn and dusk"}
+{"id": "503-15-candidate", "seed": 503, "task": 15, "variant": "candidate", "brief": "30 seconds of linked shots following one travelling musician through dawn and dusk"}

@@ -1,0 +1,39 @@
+{
+  "fused": {
+    "requests": 4,
+    "sent": 1867,
+    "received": 3092,
+    "files": 46298,
+    "median_ms": 11.375183,
+    "p95_ms": 12.358864
+  },
+  "original": {
+    "requests": 28,
+    "sent": 3154,
+    "received": 6831,
+    "files": 46298,
+    "median_ms": 24.060298,
+    "p95_ms": 26.987176
+  },
+  "fast": {
+    "requests": 4,
+    "sent": 1867,
+    "received": 3092,
+    "files": 2702181,
+    "median_ms": 17.974642000000003,
+    "p95_ms": 26.049273
+  },
+  "candidate": {
+    "requests": 28,
+    "sent": 3154,
+    "received": 6831,
+    "files": 46298,
+    "median_ms": 19.302452000000002,
+    "p95_ms": 24.815666
+  },
+  "system": "Linux x86_64",
+  "binaries": [
+    "500221464aeca934e9d111c1d1dec70647cf61a7c69540897bc5c2a15678a385",
+    "bf6636cb6565d55d6bc8b9bc553d5a5b177ca991c36f1da56ff99cfc84fe9401"
+  ]
+}

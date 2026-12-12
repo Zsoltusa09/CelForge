@@ -1,4 +1,6 @@
-# Reference studies
+# 150 reference studies
+
+[Additional 123 studies](collection.png) include environment and prop tiles 28–102, inventory crops 103–126 and character poses and sequences 127–150. The contact sheet shows up to seven poses per sequence. Open the numbered PNG for the full strip. These are individual studies, often from the same source sheet. Their distribution skews toward small game graphics. Realistic anatomy remains linked reading. Use `--tag plants` or `{"tool":"inspect","refs":{"tag":"material"}}` for secondary terms. Tags are derived from notes.
 
 [Silhouettes, tiles and motion](contact.png) · [Scenes and materials](styles.png) · [Sources, checksums, timings and notes](manifest.json)
 

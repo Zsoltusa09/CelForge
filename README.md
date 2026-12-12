@@ -8,25 +8,40 @@ Draw a sprite, animate it, and fix a single frame with an AI agent or a native e
 
 The [skill](.agents/skills/draw-pixel-art/SKILL.md) directs the agent to draw and animate with Cel.Forge and rules out ImageGen. This is an instruction for agents, not a technical restriction on other programs. For a large scene the agent plans every asset and movement, then checks each drawing, its motion and the final composite.
 
+- [Character detail and wind](.agents/skills/draw-pixel-art/references/characters.md) · [Captain animation](examples/art/gust.apng) · [Experiments and measurements](CHARACTER-PLAN.md)
 - [Style guide](.agents/skills/draw-pixel-art/references/styles.md) covers tiny sprites through detailed realism, with illustrated reading for anatomy and lighting.
 - [Motion workshop](.agents/skills/draw-pixel-art/references/motion.md) includes jump timing, foot planting, prop transfers, acting, effects and camera moves.
-- [Browse 27 offline studies](refs/README.md) or inspect the two sheets below.
+- [Browse 150 offline studies](refs/README.md) including the [new contact sheet](refs/collection.png).
 
 ![Scenes, lighting and inventory studies](refs/styles.png)
 ![Tiles, silhouettes and animation poses](refs/contact.png)
 
-## Download v0.1.1
+## Development build 0.2.0
 
-This update changes the skill and reference library. The Rust executables are unchanged from v0.1.0.
+Use the matching program and skill together. The previous GitHub release lacks these commands.
 
-| Choose your setup | Download |
-| --- | --- |
-| Draw and animate on Linux x86-64 with X11 | [Studio — editor, CLI, MCP, skill, references and examples](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.1/downloads/Cel.Forge-Studio-linux-x86_64.tar.gz) |
-| Use a local AI agent or scripts on Linux x86-64 | [Headless — CLI, MCP and skill](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.1/downloads/Cel.Forge-Headless-linux-x86_64.tar.gz) |
-| Add drawing guidance to a skill-aware agent | [Pixel-art skill ZIP](https://raw.githubusercontent.com/Zsoltusa09/CelForge/v0.1.1/downloads/draw-pixel-art.zip) |
-| Build or modify the program | [Source ZIP](https://github.com/Zsoltusa09/CelForge/archive/refs/tags/v0.1.1.zip) |
+- [Linux Studio](downloads/Cel.Forge-Studio-linux-x86_64.tar.gz) includes the editor, CLI, MCP server, examples, skill and catalog.
+- [Linux Headless](downloads/Cel.Forge-Headless-linux-x86_64.tar.gz) includes the CLI, MCP server, skill and catalog.
+- [Agent skill](downloads/draw-pixel-art.zip) includes the offline references. Install a binary separately.
+- [Checksums](downloads/SHA256SUMS.txt) · [Command reference](CONTRACT.md) · [Measurements and limitations](RESULTS.md)
 
-[Release notes and SHA-256 checksums](https://github.com/Zsoltusa09/CelForge/releases/tag/v0.1.1)
+### Sea breeze
+
+Open [sea.cel](examples/art/sea.cel) with this editor and press Space. The 24-frame portrait uses separate spring-driven locks, a heavier beard, a blink and hand-adjusted wave highlights. The two consecutive holds are deliberate.
+
+![Enlarged native pixel portrait](examples/art/sea-close.png)
+
+[Play the APNG](examples/art/sea.apng) · [Inspect the key poses](examples/art/sea-review.png) · [See the generator](examples/sea.py)
+
+To regenerate in a fresh directory from the source root, build the release, then run:
+
+```sh
+root="$PWD"
+mkdir -p /tmp/sea-demo
+cd "$(mktemp -d /tmp/sea-demo/run.XXXXXX)"
+python3 "$root/examples/sea.py" "$root/target/release/celforge"
+"$root/target/release/cel-editor" sea.cel
+```
 
 Cel.Forge runs locally without an API key. Your AI client handles model access and any provider charges. The skill teaches an agent how to plan poses, review motion and repair artwork. Install Studio or Headless for the drawing tools.
 
@@ -50,6 +65,7 @@ Press **Space** to play. Click frame **f3** to pause there. Click **Layer** unti
 | Pencil, eraser, fill | P, E, F |
 | Scrub, cycle layers, onion skin | Left/right arrows, Tab, N |
 | Zoom and pan | +/− and A/D/W/Down |
+| Inspect animation warnings | I |
 | Undo and redo | Z and Y |
 | Save, reload from disk, export | S, O, X |
 
@@ -93,8 +109,7 @@ Open `heart.png` in an image viewer. With Studio, run `bin/celforge < .agents/sk
 Install [stable Rust](https://rustup.rs/). Linux x86-64 is tested. Windows and macOS builds are unverified.
 
 ```sh
-git clone https://github.com/Zsoltusa09/CelForge.git
-cd CelForge
+# From this source tree
 cargo build --locked --release --features editor
 cargo test --locked
 target/release/cel-editor examples/art/courier.cel
@@ -108,10 +123,12 @@ python3 -m venv .venv
 .venv/bin/python tests/protocol.py
 .venv/bin/python tests/sessions.py
 .venv/bin/python tests/png_chunks.py
+.venv/bin/python tests/studio.py
+.venv/bin/python tests/production.py
 ```
 
 ## License and contributions
 
-The code, drawing skill and original example artwork are available under the [MIT license](LICENSE). The 27 reference studies use CC0 assets by Kenney, Pixel Frog, ScrappyStudio, Luis Zuno (ansimuz) and Jetrel. See the [contact sheet](refs/contact.png) and publisher notices under `refs/`. Dependency licenses accompany the Linux downloads.
+The code, drawing skill and original example artwork are available under the [MIT license](LICENSE). The 150 reference studies use CC0 assets by Kenney, Pixel Frog, ScrappyStudio, Luis Zuno (ansimuz) and Jetrel. See the [contact sheet](refs/contact.png) and publisher notices under `refs/`. Dependency licenses accompany the Linux downloads.
 
 [Report a bug or suggest a feature](https://github.com/Zsoltusa09/CelForge/issues). Include your OS, version and a minimal example with private paths and credentials removed.

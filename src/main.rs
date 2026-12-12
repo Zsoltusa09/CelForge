@@ -7,7 +7,7 @@ use std::{
     io::{self, BufRead, Write},
     path::{Path, PathBuf},
 };
-const HELP:&str="edit: create {id,w,h,palette,colors}, open path, or {doc,base,key?,target:{frame,layer},ops,observe?}; save path. inspect: since revision or help. view: mode full/crop/sheet/auto, rect [x,y,w,h], scale, path, frame. export: prefix. Ops: pixel x y color; line x y x y color; rect/box/ellipse/oval x y w h color; polygon/outline/polyline coordinates color; fill x y color; pattern x y rows; define name rows; stamp name x y; select x y w h; flip x/y; rotate; remap old new; offset x y; translate dx dy; layer id; frame id ms; duplicate/linked new source; link source; detach; pivot x y; duration ms; play loop/once/pingpong; tag name first last direction; visible bool; lock bool; opacity byte; order index; mask rows; copy name x y w h; scale integer; palette_order [indices]. Target range [first,last] is inclusive. edit import path, id, quantize? imports a PNG. Erase with color 0. export floor path and stride optional. inspect refs {subject,action,view,scale,palette} returns up to two studies; view ref ID returns PNG. Script: one verb per line, JSON literals or bare identifiers.";
+const HELP:&str="edit: create {id,w,h,palette,colors}, open path, or {doc,base,key?,target:{frame,layer},ops,observe?}; save path. inspect: since revision or help studio/presets/brush/animation/stamps/session. view: mode full/crop/sheet/auto, rect [x,y,w,h], scale, path, frame. export: prefix. Ops: pixel x y color; line x y x y color; rect/box/ellipse/oval x y w h color; polygon/outline/polyline coordinates color; fill x y color; pattern x y rows; define name rows; stamp name x y; select x y w h; flip x/y; rotate; remap old new; offset x y; translate dx dy; layer id; frame id ms; duplicate/linked new source; link source; detach; pivot x y; duration ms; play loop/once/pingpong; tag name first last direction; visible bool; lock bool; opacity byte; order index; mask rows; copy name x y w h; scale integer; palette_order [indices]. Target range [first,last] is inclusive. edit import path, id, quantize? imports a PNG. Erase with color 0. export floor path and stride optional. inspect refs {subject,action,view,scale,palette,style,tag} returns up to two studies; view ref ID returns PNG. Script: one verb per line, JSON literals or bare identifiers.";
 #[derive(Default)]
 struct Session {
     autosave: bool,
@@ -16,6 +16,13 @@ struct Session {
     disk: Option<(PathBuf, u64)>,
     seen: BTreeMap<String, (Vec<u8>, Value)>,
     serial: u64,
+    calls: u64,
+    input_bytes: u64,
+    output_bytes: u64,
+    image_bytes: u64,
+    hits: u64,
+    elapsed: u128,
+    views: BTreeMap<String, Value>,
 }
 fn path<'a>(v: &'a Value, k: &str) -> Result<&'a Path> {
     Ok(Path::new(
@@ -25,6 +32,50 @@ fn path<'a>(v: &'a Value, k: &str) -> Result<&'a Path> {
 struct Reply(Value, Option<Vec<u8>>);
 impl Session {
     fn run(&mut self, tool: &str, q: &Value, mcp: bool) -> Result<Reply> {
+        if tool == "inspect" && q["metrics"] == true {
+            return Ok(Reply(
+                json!({"calls":self.calls,"request_bytes":self.input_bytes,"response_bytes":self.output_bytes,"png_bytes":self.image_bytes,"hits":self.hits,"engine_us":self.elapsed,"model_tokens":null}),
+                None,
+            ));
+        }
+        let start = std::time::Instant::now();
+        let result = self.transaction(tool, q, mcp);
+        self.calls += 1;
+        self.input_bytes += q.to_string().len() as u64;
+        let mut reply = match result {
+            Ok(reply) => reply,
+            Err(e) => {
+                self.output_bytes += json!({"error":e}).to_string().len() as u64;
+                self.elapsed += start.elapsed().as_micros();
+                return Err(e);
+            }
+        };
+        if q["compact"] == true {
+            if let Some(obj) = reply.0.as_object_mut() {
+                if obj
+                    .get("frames")
+                    .and_then(Value::as_array)
+                    .is_some_and(|a| a.len() > 8)
+                {
+                    let n = obj["frames"].as_array().unwrap().len();
+                    obj.remove("frames");
+                    obj.insert("frame_count".into(), json!(n));
+                }
+                for k in ["frame_dirty", "target", "verbs"] {
+                    obj.remove(k);
+                }
+            }
+        }
+
+        self.output_bytes += reply.0.to_string().len() as u64;
+        self.image_bytes += reply.1.as_ref().map_or(0, |x| x.len() as u64);
+        if reply.0["seen"] == true {
+            self.hits += 1
+        }
+        self.elapsed += start.elapsed().as_micros();
+        Ok(reply)
+    }
+    fn transaction(&mut self, tool: &str, q: &Value, mcp: bool) -> Result<Reply> {
         let edit = tool == "edit"
             && ["ops", "script", "history"]
                 .iter()
@@ -44,6 +95,7 @@ impl Session {
             if result.is_err() {
                 self.p = old;
                 self.h = history;
+                self.views.clear();
                 self.seen.clear()
             }
             return result;
@@ -54,7 +106,10 @@ impl Session {
         if tool == "inspect" && q.get("help").is_some() {
             let help=match q["help"].as_str(){
             Some("animation")=>"frame id ms; duplicate/linked new source; target.range [first,last]; link source; detach; duration ms; pivot x y; tag name first last direction; play loop/once/pingpong. view mode sampled, count optional.",
-            Some("stamps")=>"define name [base36 rows], . skips and 0 erases; stamp name x y; repeat name x y count dx dy; copy name x y w h; select x y w h; mask [1/. rows].",
+            Some("presets")=>"preset track action x y dx dy replaces the named track across the timeline. Actions: breath walk run jump turn sit stand reach hug wave blink talk react. Use follow or limb to bake. reset weather/clips/rig clears metadata, not pixels.",
+            Some("studio")=>"at frame layer; clip name [ops]; use name; note key text; timeline frames fps; pose name x y; follow name; limb a b radius color; glow anchor radius from color; wind acceleration; gust start_ms end_ms peak; obstacle x y w h; chain root length radius stiffness drag color; bone a b length; contact name floor speed; particles burst/rain/snow/fire/smoke/leaves/dust/water/magic x y count speed lifetime_ms seed color. Motion draws all frames immediately. inspect diagnostics/summary/metrics true. view review/motion/difference/lighting count 2..12.",
+ Some("brush")=>"curve x y controlX controlY endX endY color; taper x y endX endY radius color; cluster x y radius seed color; texture from percent seed color; shade/rimlight/shadow dx dy color; light x y radius from color; scatter stamp x y w h count seed; variant dest source x/y",
+ Some("stamps")=>"define name [base36 rows], . skips and 0 erases; stamp name x y; repeat name x y count dx dy; copy name x y w h; select x y w h; mask [1/. rows].",
             Some("session")=>"edit create {id,w,h,palette,colors}; open path with autosave:true for shared revision-checked commits; save path for staged projects; history undo/redo with base. inspect since revision.",
             _=>HELP};
             return Ok(Reply(json!({"help":help}), None));
@@ -75,7 +130,15 @@ impl Session {
                     .ok_or("refs expects subject/action/view/scale/palette")?;
                 let hits = catalog
                     .iter()
-                    .filter(|e| query.iter().all(|(k, v)| e[k] == *v))
+                    .filter(|e| {
+                        query.iter().all(|(k, v)| {
+                            if k == "tag" {
+                                e["tags"].as_array().is_some_and(|tags| tags.contains(v))
+                            } else {
+                                e.get(k) == Some(v)
+                            }
+                        })
+                    })
                     .take(2)
                     .map(|e| json!({"id":e["id"],"title":e["title"],"note":e["note"]}))
                     .collect::<Vec<_>>();
@@ -182,7 +245,11 @@ impl Session {
             "inspect" => {
                 let s = &p.state;
                 return Ok(Reply(
-                    if let Some(since) = q["since"].as_u64() {
+                    if q["diagnostics"] == true {
+                        json!({"rev":p.rev,"diagnostics":s.diagnostics()?})
+                    } else if q["summary"] == true {
+                        json!({"rev":p.rev,"doc":s.id,"frames":s.frames.len(),"layers":s.layers.len(),"notes":s.studio.notes,"clips":s.studio.clips.keys().collect::<Vec<_>>(),"tracks":s.studio.anchors.keys().collect::<Vec<_>>(),"stamps":s.stamps.keys().collect::<Vec<_>>()})
+                    } else if let Some(since) = q["since"].as_u64() {
                         json!({"rev":p.rev,"changes":p.changes.iter().filter(|c|c["rev"].as_u64()>Some(since)).collect::<Vec<_>>()})
                     } else {
                         json!({"rev":p.rev,"doc":s.id,"size":[s.w,s.h],"palette":s.palette,"colors":s.colors,"layers":s.layers,"frames":s.frames,"tags":s.tags,"play":s.play})
@@ -194,10 +261,11 @@ impl Session {
             "export" => {
                 export(&p.state, path(q, "prefix")?)?;
                 if q.get("floor").is_some() {
-                    floor(
+                    floor_timed(
                         &p.state,
                         path(q, "floor")?,
                         q["stride"].as_i64().unwrap_or(3).clamp(-512, 512) as i32,
+                        q["speed"].as_i64().map(|v| v.clamp(-8192, 8192) as i32),
                     )?;
                 }
                 return Ok(Reply(receipt, None));
@@ -209,6 +277,22 @@ impl Session {
         };
         let mode = v["mode"].as_str().unwrap_or("full");
         if mode == "none" {
+            return Ok(Reply(receipt, None));
+        }
+        let mut view_key = v.clone();
+        if let Some(obj) = view_key.as_object_mut() {
+            for key in ["path", "repeat", "handle"] {
+                obj.remove(key);
+            }
+        }
+        let signature = json!([p.rev, view_key]);
+        if tool == "view"
+            && v["repeat"] != true
+            && v["handle"]
+                .as_str()
+                .is_some_and(|h| self.views.get(h) == Some(&signature))
+        {
+            receipt["seen"] = json!(true);
             return Ok(Reply(receipt, None));
         }
         let cached = q["key"]
@@ -249,6 +333,8 @@ impl Session {
                 png(s.w * count as usize, s.h, &strip)?,
                 json!({"samples":samples,"size":[s.w,s.h]}),
             )
+        } else if matches!(mode, "review" | "difference" | "motion" | "lighting") {
+            s.review(v["count"].as_u64().unwrap_or(8) as usize, mode)?
         } else if mode == "sheet" {
             let (b, meta) = sheet(s, false)?;
             (b, meta)
@@ -299,7 +385,7 @@ impl Session {
             && v["handle"].as_str().is_some_and(|k| {
                 self.seen
                     .get(k)
-                    .is_some_and(|(b, m)| b == &bytes && m == &json!([client, params, p.rev]))
+                    .is_some_and(|(b, m)| b == &bytes && m == &json!([client, params]))
             })
         {
             receipt["seen"] = json!(true);
@@ -307,20 +393,25 @@ impl Session {
         }
         self.serial += 1;
         let handle = format!("{}-{}", p.rev, self.serial);
-        if self.seen.len() >= 32 {
+        if self.seen.len() >= 32
+            || self.seen.values().map(|(b, _)| b.len()).sum::<usize>() + bytes.len() > 16_000_000
+        {
+            self.views.clear();
             self.seen.clear()
         }
-        self.seen.insert(
-            handle.clone(),
-            (bytes.clone(), json!([client, params, p.rev])),
-        );
+        if tool == "view" {
+            self.views.insert(handle.clone(), signature);
+        }
+        self.seen
+            .insert(handle.clone(), (bytes.clone(), json!([client, params])));
         receipt["view"] = params;
         receipt["handle"] = json!(handle);
         if mcp {
             Ok(Reply(receipt, Some(bytes)))
         } else {
             let dst = v["path"].as_str().unwrap_or("preview.png");
-            fs::write(dst, bytes).map_err(|e| e.to_string())?;
+            fs::write(dst, &bytes).map_err(|e| e.to_string())?;
+            self.image_bytes += bytes.len() as u64;
             receipt["path"] = json!(dst);
             Ok(Reply(receipt, None))
         }
@@ -342,7 +433,7 @@ fn handle(session: &mut Session, msg: &Value, mcp: bool) -> Option<Value> {
         }
         "ping" => json!({}),
         "tools/list" => {
-            json!({"tools":([("edit","Create, open, save, undo or apply a revisioned batch"),("inspect","Read metadata, changes since revision, or help"),("view","Observe full, crop or pose sheet PNG"),("export","Write PNG, APNG and trimmed atlas + JSON")].map(|(name,description)|json!({"name":name,"description":description,"inputSchema":{"type":"object","additionalProperties":true}})))})
+            json!({"tools":([("edit","Create, open, save, undo or apply a revisioned batch"),("inspect","Read metadata, changes since revision, or help"),("view","Observe full, crop, review, motion, difference or pose sheet PNG"),("export","Write PNG, APNG and trimmed atlas + JSON")].map(|(name,description)|json!({"name":name,"description":description,"inputSchema":{"type":"object","additionalProperties":true}})))})
         }
         "tools/call" => match session.run(
             msg["params"]["name"].as_str().unwrap_or(""),

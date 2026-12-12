@@ -33,13 +33,35 @@ pub fn crop(s: &State, bytes: &[u8], rect: [usize; 4], scale: usize) -> Result<V
     }
     png(w * scale, h * scale, &data)
 }
+fn render_all(s: &State) -> Vec<Vec<u8>> {
+    let n = s.frames.len();
+    let threads = std::thread::available_parallelism().map_or(1, |n| n.get().min(4));
+    if n * s.w * s.h < 200_000 || threads == 1 {
+        return s.frames.iter().map(|f| s.render(&f.id)).collect();
+    }
+    std::thread::scope(|scope| {
+        let workers: Vec<_> = s
+            .frames
+            .chunks(n.div_ceil(threads))
+            .map(|chunk| {
+                scope.spawn(move || chunk.iter().map(|f| s.render(&f.id)).collect::<Vec<_>>())
+            })
+            .collect();
+        workers
+            .into_iter()
+            .flat_map(|h| h.join().unwrap())
+            .collect()
+    })
+}
 pub fn sheet(s: &State, trim: bool) -> Result<(Vec<u8>, Value)> {
+    sheet_from(s, trim, &render_all(s))
+}
+fn sheet_from(s: &State, trim: bool, rendered: &[Vec<u8>]) -> Result<(Vec<u8>, Value)> {
     let mut frames = vec![];
     let mut chunks = vec![];
     let mut width = 0;
     let mut height = 1;
-    for f in &s.frames {
-        let data = s.render(&f.id);
+    for (f, data) in s.frames.iter().zip(rendered) {
         let (mut x, mut y, mut right, mut bottom) = (0, 0, s.w, s.h);
         if trim {
             x = s.w;
@@ -82,12 +104,9 @@ pub fn sheet(s: &State, trim: bool) -> Result<(Vec<u8>, Value)> {
 }
 pub fn export(s: &State, prefix: &Path) -> Result<()> {
     let io = |e: std::io::Error| e.to_string();
-    fs::write(
-        prefix.with_extension("png"),
-        png(s.w, s.h, &s.render(&s.frames[0].id))?,
-    )
-    .map_err(io)?;
-    let (sheet, meta) = sheet(s, true)?;
+    let rendered = render_all(s);
+    fs::write(prefix.with_extension("png"), png(s.w, s.h, &rendered[0])?).map_err(io)?;
+    let (sheet, meta) = sheet_from(s, true, &rendered)?;
     fs::write(prefix.with_extension("sheet.png"), sheet).map_err(io)?;
     fs::write(
         prefix.with_extension("json"),
@@ -108,13 +127,16 @@ pub fn export(s: &State, prefix: &Path) -> Result<()> {
             .set_frame_delay(frame.ms, 1000)
             .map_err(|e| e.to_string())?;
         writer
-            .write_image_data(&s.render(&frame.id))
+            .write_image_data(&rendered[i])
             .map_err(|e| e.to_string())?
     }
     writer.finish().map_err(|e| e.to_string())
 }
 /// In-place gait preview. The floor moves left by the requested pixels per pose.
 pub fn floor(s: &State, path: &Path, stride: i32) -> Result<()> {
+    floor_timed(s, path, stride, None)
+}
+pub fn floor_timed(s: &State, path: &Path, stride: i32, speed: Option<i32>) -> Result<()> {
     let file = fs::File::create(path).map_err(|e| e.to_string())?;
     let (w, h) = (s.w, s.h + 3);
     let mut enc = png::Encoder::new(BufWriter::new(file), w as u32, h as u32);
@@ -135,15 +157,20 @@ pub fn floor(s: &State, path: &Path, stride: i32) -> Result<()> {
         })
         .max()
         .unwrap_or(s.h);
+    let mut elapsed = 0_i64;
     for (j, i) in seq.into_iter().enumerate() {
         let f = &s.frames[i];
+        let delta = speed.map_or(j as i32 * stride, |v| {
+            ((elapsed * v as i64) as f64 / 1000.).round() as i32
+        });
+        elapsed += f.ms as i64;
         let rgba = s.render(&f.id);
         let mut data = vec![0; w * h * 4];
         for y in 0..h {
             for x in 0..w {
                 let k = (y * w + x) * 4;
                 let bg = if y >= bottom {
-                    if (x as i32 + j as i32 * stride).rem_euclid(9) < 2 {
+                    if (x as i32 + delta).rem_euclid(9) < 2 {
                         [92u8, 100, 92]
                     } else {
                         [121, 133, 116]

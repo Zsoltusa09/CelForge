@@ -66,6 +66,12 @@ fn main() -> Result<(), String> {
         previous_down = down;
         for key in keys {
             match key {
+                Key::I => {
+                    status = match p.state.diagnostics() {
+                        Ok(r) => format!("{} warnings  {}", r["total"], r["warnings"][0]),
+                        Err(e) => e,
+                    };
+                }
                 Key::S => match p.save(&path, Some(disk)) {
                     Ok(()) => {
                         disk = p.rev;

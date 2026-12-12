@@ -42,5 +42,7 @@ if notes.exists():
     for e,n in zip(entries,json.loads(notes.read_text()),strict=True):e['note']=n
 from styles import extend
 extend(entries, Path(sys.argv[1]))
+import collection
+collection.extend(entries,Path(sys.argv[1]),OUT)
 (OUT/'manifest.json').write_text(json.dumps(entries,indent=2)+'\n')
 sheet.save(OUT/'contact.png')

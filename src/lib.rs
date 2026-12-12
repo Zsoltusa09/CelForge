@@ -9,6 +9,7 @@ use std::{
 };
 pub mod import;
 pub mod output;
+pub mod studio;
 pub type Result<T> = std::result::Result<T, String>;
 pub fn err<T>(s: &str) -> Result<T> {
     Err(s.into())
@@ -50,6 +51,8 @@ pub struct State {
     pub play: String,
     pub next: u64,
     pub stamps: Map<String, Vec<String>>,
+    #[serde(default, skip_serializing_if = "studio::Studio::empty")]
+    pub studio: studio::Studio,
 }
 #[derive(Clone, Serialize, Deserialize)]
 pub struct Project {
@@ -127,6 +130,7 @@ impl State {
             play: "loop".into(),
             next: 1,
             stamps: Map::new(),
+            studio: Default::default(),
         };
         s.validate()?;
         Ok(s)
@@ -150,6 +154,7 @@ impl State {
         {
             return err("document limits or palette invalid");
         }
+        self.validate_studio()?;
         let mut ids = std::collections::BTreeSet::new();
         for f in &self.frames {
             if !valid_id(&f.id) || f.ms == 0 || !ids.insert(&f.id) {
@@ -259,6 +264,9 @@ impl State {
                 if x < 0 || y < 0 || x >= self.w as i32 || y >= self.h as i32 {
                     continue;
                 }
+                if idx == 0 {
+                    continue;
+                }
                 let s = self.palette[idx as usize];
                 let off = 4 * (y as usize * self.w + x as usize);
                 blend(&mut out[off..off + 4], s, l.opacity);
@@ -299,6 +307,54 @@ impl State {
             }
         }
         Ok(())
+    }
+    // A changed source byte can only affect the corresponding composited pixel.
+    // Fall back to the full compositor for placement and palette changes.
+    fn delta_region(&self, old: &Self, f: &str) -> [usize; 4] {
+        let full = [0, 0, self.w, self.h];
+        if self.layers != old.layers || self.palette != old.palette {
+            return full;
+        }
+        let (mut x, mut y, mut right, mut bottom) = (self.w, self.h, 0, 0);
+        for layer in self.layers.iter().filter(|l| l.visible) {
+            let k = format!("{f}/{}", layer.id);
+            let (a, b) = match (old.cels.get(&k), self.cels.get(&k)) {
+                (Some(a), Some(b)) if a.offset == b.offset => (a, b),
+                (None, None) => continue,
+                _ => return full,
+            };
+            let (left, next) = (&old.data[&a.data], &self.data[&b.data]);
+            if Arc::ptr_eq(left, next) {
+                continue;
+            }
+            for (row, (u, v)) in left
+                .chunks_exact(self.w)
+                .zip(next.chunks_exact(self.w))
+                .enumerate()
+            {
+                if u == v {
+                    continue;
+                }
+                let py = row as i32 + b.offset[1];
+                if !(0..self.h as i32).contains(&py) {
+                    continue;
+                }
+                let start = u.iter().zip(v).position(|(a, b)| a != b).unwrap() as i32 + b.offset[0];
+                let end =
+                    u.iter().zip(v).rposition(|(a, b)| a != b).unwrap() as i32 + 1 + b.offset[0];
+                if end <= 0 || start >= self.w as i32 {
+                    continue;
+                }
+                x = x.min(start.max(0) as usize);
+                right = right.max((end as usize).min(self.w));
+                y = y.min(py as usize);
+                bottom = bottom.max(py as usize + 1);
+            }
+        }
+        if right == 0 {
+            return [0; 4];
+        }
+        [x, y, right - x, bottom - y]
     }
     fn same_placements(&self, prev: &Self, frame: &str) -> bool {
         self.palette == prev.palette
@@ -348,6 +404,7 @@ impl State {
 }
 #[derive(Debug)]
 pub enum Op {
+    Studio(studio::Command),
     Translate(i32, i32),
     Repeat(String, i32, i32, i32, i32, i32),
     Mask(Vec<String>),
@@ -410,6 +467,9 @@ impl Op {
             }
             Ok(r)
         };
+        if let Some(c) = studio::Command::parse(s, verb, a)? {
+            return Ok(Self::Studio(c));
+        }
         Ok(match (verb, a) {
             ("repeat", [key, x, y, count, dx, dy]) if (1..=512).contains(&n(count)?) => {
                 Self::Repeat(id(key)?, n(x)?, n(y)?, n(count)?, n(dx)?, n(dy)?)
@@ -551,12 +611,64 @@ impl Project {
             return err("expanded batch exceeds 4096 operations");
         }
         let mut visited = std::collections::BTreeSet::new();
-        for f in targets {
+        let mut work = 0usize;
+        let mut expanded = ops.len() * targets.len();
+        for first in targets {
+            let mut f = first;
+            let mut l = l;
             let mut mask: Vec<String> = Vec::new();
             sel = [0, 0, s.w as i32, s.h as i32];
             for (i, v) in ops.iter().enumerate() {
                 Op::parse(&s, v)
                     .and_then(|op| {
+                        if let Op::Studio(studio::Command::At(ref frame, ref layer)) = op {
+                            if q["target"].get("range").is_some() {
+                                return err("at cannot switch a range");
+                            }
+                            s.target(frame, layer)?;
+                            f = frame.clone();
+                            l = v[2].as_str().unwrap();
+                            sel = [0, 0, s.w as i32, s.h as i32];
+                            mask.clear();
+                            return Ok(());
+                        }
+                        if let Op::Studio(studio::Command::Use(ref key)) = op {
+                            if q["target"].get("range").is_some() {
+                                return err("use a clip on one target");
+                            }
+                            let list = s.studio.clips.get(key).ok_or("unknown clip")?.clone();
+                            expanded += list.len();
+                            if expanded > 4096 {
+                                return err("expanded clip limit");
+                            }
+                            for op in list {
+                                let sub = Op::parse(&s, &op)?;
+                                if let Op::Studio(ref c) = sub {
+                                    work += c.cost(&s);
+                                    if work > 64_000_000 {
+                                        return err("studio work limit");
+                                    }
+                                }
+                                s.run(&f, l, sub, &mut sel, &mut mask)?;
+                            }
+                            return Ok(());
+                        }
+                        if let Op::Studio(ref command) = op {
+                            work += command.cost(&s);
+                            if work > 64_000_000 {
+                                return err("studio work limit, split the batch");
+                            }
+                            if q["target"].get("range").is_some()
+                                && !matches!(
+                                    command,
+                                    studio::Command::Brush(..)
+                                        | studio::Command::Scatter(..)
+                                        | studio::Command::Anchor(..)
+                                )
+                            {
+                                return err("global command cannot target range");
+                            }
+                        }
                         let raster = matches!(
                             op,
                             Op::Paint(..)
@@ -568,7 +680,14 @@ impl Project {
                                 | Op::Repeat(..)
                                 | Op::Pattern(..)
                         );
-                        if raster {
+                        if raster
+                            || matches!(
+                                op,
+                                Op::Studio(
+                                    studio::Command::Brush(..) | studio::Command::Scatter(..)
+                                )
+                            )
+                        {
                             if let Some(c) = s.cels.get(&format!("{f}/{l}")) {
                                 if !visited.insert((i, c.data)) {
                                     return Ok(());
@@ -580,9 +699,11 @@ impl Project {
                     .map_err(|e| format!("op {i}: {e}; inspect help or target IDs"))?
             }
         }
+        // A detached placement or link can orphan a logical payload.
+        let live: std::collections::BTreeSet<_> = s.cels.values().map(|cel| cel.data).collect();
+        s.data.retain(|id, _| live.contains(id));
         s.validate()?;
-        let prev = self.state.clone();
-        let mut result = self.commit(s);
+        let (mut result, prev) = self.commit(s);
         if result["changed"] == true {
             result["target"] = q["target"].clone();
             result["verbs"] = json!(ops
@@ -607,7 +728,7 @@ impl Project {
         }
         Ok(result)
     }
-    fn commit(&mut self, s: State) -> Value {
+    fn commit(&mut self, s: State) -> (Value, State) {
         let changed = self.state != s;
         let mut per_frame = Map::new();
         let mut frames = vec![];
@@ -617,26 +738,40 @@ impl Project {
                 continue;
             }
             let mut local = [s.w as i32, s.h as i32, -1, -1];
-            let a = self.state.render(&f.id);
-            let b = s.render(&f.id);
+            let region = s.delta_region(&self.state, &f.id);
+            let [rx, ry, rw, rh] = region;
+            let (a, b) = if rw == 0 {
+                (vec![], vec![])
+            } else if rw * rh < s.w * s.h / 2 {
+                let mut a = vec![0; s.w * s.h * 4];
+                let mut b = a.clone();
+                self.state.refresh(&f.id, &mut a, region).unwrap();
+                s.refresh(&f.id, &mut b, region).unwrap();
+                (a, b)
+            } else {
+                (self.state.render(&f.id), s.render(&f.id))
+            };
             let mut touched = false;
-            for (i, (p, q)) in a.chunks_exact(4).zip(b.chunks_exact(4)).enumerate() {
-                if p != q {
-                    let x = (i % s.w) as i32;
-                    let y = (i / s.w) as i32;
-                    local = [
-                        local[0].min(x),
-                        local[1].min(y),
-                        local[2].max(x),
-                        local[3].max(y),
-                    ];
-                    bounds = [
-                        bounds[0].min(x),
-                        bounds[1].min(y),
-                        bounds[2].max(x),
-                        bounds[3].max(y),
-                    ];
-                    touched = true
+            for yy in ry..ry + rh {
+                for xx in rx..rx + rw {
+                    let i = yy * s.w + xx;
+                    if a[4 * i..4 * i + 4] != b[4 * i..4 * i + 4] {
+                        let x = (i % s.w) as i32;
+                        let y = (i / s.w) as i32;
+                        local = [
+                            local[0].min(x),
+                            local[1].min(y),
+                            local[2].max(x),
+                            local[3].max(y),
+                        ];
+                        bounds = [
+                            bounds[0].min(x),
+                            bounds[1].min(y),
+                            bounds[2].max(x),
+                            bounds[3].max(y),
+                        ];
+                        touched = true
+                    }
                 }
             }
             if touched {
@@ -658,7 +793,7 @@ impl Project {
             }
         }
         let per_frame = json!(per_frame);
-        self.state = s;
+        let previous = std::mem::replace(&mut self.state, s);
         if changed {
             self.rev += 1
         }
@@ -676,7 +811,7 @@ impl Project {
         if changed {
             self.changes.push(r.clone())
         }
-        r
+        (r, previous)
     }
     pub fn history(&mut self, undo: bool, h: &mut History) -> Result<Value> {
         let (from, to) = if undo {
@@ -686,8 +821,9 @@ impl Project {
         };
         let mut s = from.pop().ok_or("history empty")?;
         s.next = s.next.max(self.state.next);
-        to.push(self.state.clone());
-        Ok(self.commit(s))
+        let (r, prev) = self.commit(s);
+        to.push(prev);
+        Ok(r)
     }
     pub fn load(path: &Path) -> Result<Self> {
         let f = fs::File::open(path).map_err(|e| e.to_string())?;
@@ -699,7 +835,7 @@ impl Project {
             return err("project too large");
         }
         let mut p: Self = serde_json::from_slice(&buf).map_err(|e| e.to_string())?;
-        if p.version != 1 {
+        if !matches!(p.version, 1 | 2) {
             return err("unsupported project version");
         }
         let mut logical = Map::new();
@@ -738,6 +874,9 @@ impl Project {
             }
         }
         let mut wire = self.clone();
+        if !wire.state.studio.empty() {
+            wire.version = 2;
+        }
         let mut canonical = Map::<&[u8], u64>::new();
         let mut physical = Map::new();
         for (&id, pixels) in &self.state.data {
@@ -792,7 +931,11 @@ impl State {
         let fi = self.frames.iter().position(|v| v.id == f).unwrap();
         let li = self.layers.iter().position(|v| v.id == l).unwrap();
         match op {
+            Studio(cmd) => self.studio_run(f, l, cmd, sel, mask)?,
             Reorder(order) => {
+                if !self.studio.clips.is_empty() {
+                    return err("palette order would invalidate stored clip indices");
+                }
                 let mut perm = order.clone();
                 perm.sort_unstable();
                 if order.first() != Some(&0) || perm != (0..self.palette.len()).collect::<Vec<_>>()
@@ -853,6 +996,19 @@ impl State {
                 self.target(&from, l)?;
                 if self.frames.iter().any(|v| v.id == to) || self.frames.len() >= 128 {
                     return err("duplicate or excess frame");
+                }
+                if !linked
+                    && (self.data.len()
+                        + self
+                            .layers
+                            .iter()
+                            .filter(|l| self.cels.contains_key(&format!("{from}/{}", l.id)))
+                            .count())
+                        * self.w
+                        * self.h
+                        > 4_000_000
+                {
+                    return err("duplicate exceeds document pixel budget");
                 }
                 let mut frame = self.frames.iter().find(|v| v.id == from).unwrap().clone();
                 frame.id = to.clone();
